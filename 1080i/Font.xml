@@ -772,6 +772,35 @@
 			<style>lighten</style>
             <size>30</size>
         </font>
+        <!-- Add-on compatibility fonts (Seren / Prism dialogs) -->
+        <font>
+            <name>font9</name>
+            <filename>Netflix-sans-medium.ttf</filename>
+            <style>lighten</style>
+            <size>18</size>
+        </font>
+        <font>
+            <name>font_tiny</name>
+            <filename>Netflix-sans-medium.ttf</filename>
+            <style>lighten</style>
+            <size>20</size>
+        </font>
+        <font>
+            <name>font27</name>
+            <filename>Netflix-sans-medium.ttf</filename>
+            <style>lighten</style>
+            <size>27</size>
+        </font>
+        <font>
+            <name>font15_title</name>
+            <filename>Netflix-sans-bold.ttf</filename>
+            <size>30</size>
+        </font>
+        <font>
+            <name>font35_title</name>
+            <filename>Netflix-sans-bold.ttf</filename>
+            <size>35</size>
+        </font>
 	</fontset>
 	<fontset id="Arial" unicode="true">
 		<!-- ==================== -->
@@ -1519,6 +1548,37 @@
             <size>29</size>
 			<linespacing>1.04</linespacing>
         </font>
+        <!-- Add-on compatibility fonts (Seren / Prism dialogs) -->
+        <font>
+            <name>font9</name>
+            <filename>Arial.ttf</filename>
+            <style>lighten</style>
+            <size>18</size>
+        </font>
+        <font>
+            <name>font_tiny</name>
+            <filename>Arial.ttf</filename>
+            <style>lighten</style>
+            <size>20</size>
+        </font>
+        <font>
+            <name>font27</name>
+            <filename>Arial.ttf</filename>
+            <style>lighten</style>
+            <size>27</size>
+        </font>
+        <font>
+            <name>font15_title</name>
+            <filename>Arial.ttf</filename>
+            <style>bold</style>
+            <size>30</size>
+        </font>
+        <font>
+            <name>font35_title</name>
+            <filename>Arial.ttf</filename>
+            <style>bold</style>
+            <size>35</size>
+        </font>
 	</fontset>
 	<fontset id="Inter" unicode="true">
 		<!-- ==================== -->
@@ -2215,6 +2275,35 @@
             <filename>Inter-Regular.ttf</filename>
             <size>29</size>
 			<linespacing>1</linespacing>
+        </font>
+        <!-- Add-on compatibility fonts (Seren / Prism dialogs) -->
+        <font>
+            <name>font9</name>
+            <filename>Inter-Regular.ttf</filename>
+            <style>lighten</style>
+            <size>18</size>
+        </font>
+        <font>
+            <name>font_tiny</name>
+            <filename>Inter-Regular.ttf</filename>
+            <style>lighten</style>
+            <size>20</size>
+        </font>
+        <font>
+            <name>font27</name>
+            <filename>Inter-Regular.ttf</filename>
+            <style>lighten</style>
+            <size>27</size>
+        </font>
+        <font>
+            <name>font15_title</name>
+            <filename>Inter-Bold.ttf</filename>
+            <size>30</size>
+        </font>
+        <font>
+            <name>font35_title</name>
+            <filename>Inter-Bold.ttf</filename>
+            <size>35</size>
         </font>
 	</fontset>	
 </fonts>

@@ -36,7 +36,7 @@
     <item name="anime">
         <label>$LOCALIZE[31603]</label>
         <action>ActivateWindow(1120,return)</action>
-        <icon>shortcuts/tv.png</icon>
+        <icon>special://skin/extras/icons/addonlanguage.png</icon>
         <visible>!Skin.HasSetting(HideAnimeHub)</visible>
     </item>
     <item name="adult">
@@ -364,6 +364,11 @@
   </submenu>
 
 
+  <icons>
+    <source label="Hub Icons" icon="DefaultFolder.png">special://skin/extras/icons/</source>
+    <source label="Browse...">browse</source>
+  </icons>
+
   <groupings>
     <group name="common" label="$LOCALIZE[31593]">
       <shortcut name="137-activatewindow-1109-return" label="$LOCALIZE[137]" icon="shortcuts/search.png">
@@ -399,7 +404,7 @@
       <shortcut name="32022-activatewindow-1116-return" label="$LOCALIZE[31592]" icon="shortcuts/antenna.png" visible="PVR.HasTVChannels | PVR.HasRadioChannels">
         <action>ActivateWindow(1116,return)</action>
       </shortcut>
-      <shortcut name="anime-activatewindow-1120-return" label="$LOCALIZE[31603]" icon="shortcuts/tv.png">
+      <shortcut name="anime-activatewindow-1120-return" label="$LOCALIZE[31603]" icon="special://skin/extras/icons/addonlanguage.png">
         <action>ActivateWindow(1120,return)</action>
       </shortcut>
       <shortcut name="12600-activatewindow-weather" label="$LOCALIZE[12600]" icon="shortcuts/weather.png">

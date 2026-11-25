@@ -1,68 +1,66 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- BINGIE -->
+<!-- Toast notifications and error messages: same look, size and location as the database sync / background progress notification (DialogExtendedProgressBar.xml) -->
 <window>
-    <controls>
-        <!-- Default notification -->
-        <control type="group">
-            <depth>0.54</depth>
-            <top>40</top>
-            <right>-20</right>
-            <width>700</width>
-            <animation type="WindowOpen" reversible="false">
-                <effect type="slide" start="160" end="0" tween="cubic" easing="out" time="500" />
-            </animation>
-            <animation type="WindowClose" reversible="false">
-                <effect type="slide" start="0" end="160" tween="cubic" easing="out" time="400" />
-                <effect type="fade" start="100" end="0" tween="cubic" easing="out" time="400" />
-            </animation>
-            <visible>!Window.IsVisible(startup)</visible>
-            <!-- panel bg -->
-            <control type="image">
-                <left>0</left>
-                <top>0</top>
-                <width>700</width>
-                <height>230</height>
-                <texture colordiffuse="bf5d5d5d">colors/color_trans_40%white.png</texture>
-                <bordersize>20</bordersize>
-            </control>
-            <control type="image" id="400">
-                <description>avatar</description>
-                <left>40</left>
-                <top>40</top>
-                <width>150</width>
-                <height>150</height>
-                <aspectratio>stretch</aspectratio>
-            </control>
-
-            <control type="grouplist">
-                <orientation>vertical</orientation>
-                <usecontrolcoords>true</usecontrolcoords>
-                <width>470</width>
-                <height>190</height>
-                <left>208</left>
-                <top>51</top>
-                <itemgap>5</itemgap>
-                <control type="fadelabel" id="401">
-                    <description>Line 1 Label</description>
-                    <width>452</width>
-                    <height>38</height>
-                    <font>Bold34</font>
-                    <aligny>center</aligny>
-                    <scrollout>false</scrollout>
-                    <pauseatend>2000</pauseatend>
-                    <visible>!String.IsEmpty(Control.GetLabel(401))</visible>
-                </control>
-                <control type="fadelabel" id="402">
-                    <description>Line 2 Label</description>
-					<top>46</top>
-                    <width>452</width>
-                    <height>35</height>
-                    <font>Reg30</font>
-                    <aligny>center</aligny>
-                    <scrollout>false</scrollout>
-                    <pauseatend>2000</pauseatend>
-                </control>
-            </control>
-        </control>
+	<animation effect="fade" start="0" end="100" time="300">WindowOpen</animation>
+	<animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	<depth>0.54</depth>
+	<controls>
+		<!-- Vignette Mask -->
+		<control type="image">
+			<width>1920</width>
+			<height>290</height>
+			<texture background="true" flipy="true">overlays/osd_gradient.png</texture>
+			<visible>!Window.IsVisible(startup)</visible>
+		</control>
+		<control type="group">
+			<right>20</right>
+			<width>80</width>
+			<top>10</top>
+			<visible>!Window.IsVisible(startup)</visible>
+			<!-- icon, same size and position as the sync spinner -->
+			<control type="image" id="400">
+				<description>icon</description>
+				<left>20</left>
+				<top>10</top>
+				<width>60</width>
+				<height>60</height>
+				<aspectratio>keep</aspectratio>
+			</control>
+			<!-- text, right aligned next to the icon like the sync label -->
+			<control type="grouplist">
+				<left>-770</left>
+				<top>6</top>
+				<width>750</width>
+				<height>70</height>
+				<orientation>vertical</orientation>
+				<usecontrolcoords>true</usecontrolcoords>
+				<align>right</align>
+				<itemgap>0</itemgap>
+				<control type="fadelabel" id="401">
+					<description>Line 1 Label</description>
+					<width>750</width>
+					<height>35</height>
+					<font>Reg26</font>
+					<textcolor>white</textcolor>
+					<align>right</align>
+					<aligny>center</aligny>
+					<scrollout>false</scrollout>
+					<pauseatend>2000</pauseatend>
+					<visible>!String.IsEmpty(Control.GetLabel(401))</visible>
+				</control>
+				<control type="fadelabel" id="402">
+					<description>Line 2 Label</description>
+					<width>750</width>
+					<height>35</height>
+					<font>Reg26</font>
+					<textcolor>white</textcolor>
+					<align>right</align>
+					<aligny>center</aligny>
+					<scrollout>false</scrollout>
+					<pauseatend>2000</pauseatend>
+				</control>
+			</control>
+		</control>
 	</controls>
 </window>
