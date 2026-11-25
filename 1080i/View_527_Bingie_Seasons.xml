@@ -9,8 +9,8 @@
             <height>50</height>
             <itemgap>15</itemgap>
 
-            <include condition="Skin.HasSetting(details_row_thumbs) + !Skin.HasSetting(AddRaitingTrakt)">Thumbs_Up_Details_Row</include>
-			<include condition="Skin.HasSetting(details_row_thumbs) + !Skin.HasSetting(AddRaitingTrakt)">Thumbs_Down_Details_Row</include>
+            <include condition="Skin.HasSetting(details_row_thumbs) + [!Skin.HasSetting(AddRaitingTrakt) | Skin.HasSetting(UseSimkl)]">Thumbs_Up_Details_Row</include>
+			<include condition="Skin.HasSetting(details_row_thumbs) + [!Skin.HasSetting(AddRaitingTrakt) | Skin.HasSetting(UseSimkl)]">Thumbs_Down_Details_Row</include>
 			<include condition="Skin.HasSetting(details_row_new)">New_Tag_Details_Row</include>
             <include condition="Skin.HasSetting(details_row_rating)">Percentage_Rating_Details_Row_Seasons</include>
 

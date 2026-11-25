@@ -1306,8 +1306,8 @@ msgid "Bingie Episodes"
 msgstr ""
 
 msgctxt "#31319"
-msgid "Trakt Popular TV Shows"
-msgstr "Trakt 热门剧集"
+msgid "Popular TV Shows"
+msgstr "热门剧集"
 
 msgctxt "#31320"
 msgid "Enable Top 250 sublabel on video info"
@@ -1334,16 +1334,16 @@ msgid "Show current weather"
 msgstr "显示当前天气"
 
 msgctxt "#31326"
-msgid "Trakt Popular Movies"
-msgstr "Trakt 热门电影"
+msgid "Popular Movies"
+msgstr "热门电影"
 
 msgctxt "#31327"
 msgid "Clearlogo/title position (except Bingie views)"
 msgstr "透明徽标/标题位置（Bingie 视图除外）"
 
 msgctxt "#31328"
-msgid "Trakt Trending TV Shows"
-msgstr "Trakt 趋势剧集"
+msgid "Trending TV Shows"
+msgstr "趋势剧集"
 
 msgctxt "#31329"
 msgid "Top left"
@@ -1378,8 +1378,8 @@ msgid "Most Voted TV Shows"
 msgstr "最多投票剧集"
 
 msgctxt "#31337"
-msgid "Trakt Trending Movies"
-msgstr "Trakt 趋势电影"
+msgid "Trending Movies"
+msgstr "趋势电影"
 
 msgctxt "#31338"
 msgid "Prefer white ratings and studio logo"

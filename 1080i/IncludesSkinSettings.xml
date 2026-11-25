@@ -180,6 +180,8 @@
             <include>General_Resources_Settings</include>
             <include>General_Splash_Screen_Settings</include>
             <include>General_Advanced_Settings</include>
+            <include>General_Tracking_Settings</include>
+            <include>General_Hub_Visibility_Settings</include>
         </include>
     </include>
 
@@ -665,6 +667,13 @@
             <onclick>Skin.ToggleSetting(DisableStaticSlimMenu)</onclick>
             <selected>Skin.HasSetting(DisableStaticSlimMenu)</selected>
         </control>
+        <!--hide switch profiles button-->
+        <control type="radiobutton" id="31580">
+            <include>SkinSettings_Button</include>
+            <label>$LOCALIZE[31580]</label>
+            <onclick>Skin.ToggleSetting(HideSwitchProfiles)</onclick>
+            <selected>Skin.HasSetting(HideSwitchProfiles)</selected>
+        </control>
         <!--disable all submenus-->
         <control type="radiobutton" id="31265">
             <include>SkinSettings_Button</include>
@@ -771,6 +780,60 @@
     </include>
 
     <!-- Video Dialog Settings -->
+    <include name="General_Tracking_Settings">
+        <control type="label" id="31610">
+            <include>SkinSettings_Header</include>
+            <label>$LOCALIZE[31610]</label>
+        </control>
+		<!-- Tracking service -->
+		<control type="radiobutton" id="31581">
+            <include>SkinSettings_Button</include>
+            <label>$LOCALIZE[31581]</label>
+            <onclick>Skin.ToggleSetting(UseSimkl)</onclick>
+            <selected>Skin.HasSetting(UseSimkl)</selected>
+        </control>
+		<control type="button" id="31582">
+            <include>SkinSettings_Button</include>
+            <label>$LOCALIZE[31582]</label>
+            <label2>$VAR[SimklAuthStatus]</label2>
+            <onclick>RunScript(plugin.video.tmdb.bingie.helper,authenticate_simkl)</onclick>
+            <visible>Skin.HasSetting(UseSimkl)</visible>
+        </control>
+		<!-- Replace Add to My List with Add/Remove Trakt Watchlist -->
+    </include>
+
+    <include name="General_Hub_Visibility_Settings">
+        <control type="label" id="31614">
+            <include>SkinSettings_Header</include>
+            <label>$LOCALIZE[31614]</label>
+        </control>
+        <control type="radiobutton" id="31615">
+            <include>SkinSettings_Button</include>
+            <label>$LOCALIZE[31615]</label>
+            <onclick>Skin.ToggleSetting(HideAnimeHub)</onclick>
+            <selected>!Skin.HasSetting(HideAnimeHub)</selected>
+        </control>
+        <control type="radiobutton" id="31616">
+            <include>SkinSettings_Button</include>
+            <label>$LOCALIZE[31616]</label>
+            <onclick>Skin.ToggleSetting(ShowAdultHub)</onclick>
+            <selected>Skin.HasSetting(ShowAdultHub)</selected>
+        </control>
+        <control type="radiobutton" id="31617">
+            <include>SkinSettings_Button</include>
+            <label>$LOCALIZE[31617]</label>
+            <onclick>Skin.ToggleSetting(AdultHubPinLock)</onclick>
+            <onclick condition="String.IsEmpty(Skin.String(AdultHubPin))">Skin.SetNumeric(AdultHubPin)</onclick>
+            <selected>Skin.HasSetting(AdultHubPinLock)</selected>
+        </control>
+        <control type="button" id="31618">
+            <include>SkinSettings_Button</include>
+            <label>$LOCALIZE[31618]</label>
+            <label2>$VAR[AdultHubPinStatus]</label2>
+            <onclick>Skin.SetNumeric(AdultHubPin)</onclick>
+        </control>
+    </include>
+
     <include name="Video_Info_Dialog_Settings">
         <!-- video information dialog -->
         <control type="label" id="31044">
@@ -811,7 +874,6 @@
             <label2>$INFO[Skin.String(cast_number,, [LOWERCASE]$LOCALIZE[29994][/LOWERCASE]]</label2>
             <onclick>Skin.SetNumeric(cast_number)</onclick>
         </control>
-		<!-- Replace Add to My List with Add/Remove Trakt Watchlist -->
 		<control type="radiobutton" id="31214">
             <include>SkinSettings_Button</include>
             <label>$LOCALIZE[31214]</label>
@@ -824,7 +886,7 @@
             <include>SkinSettings_Button</include>
             <label>$LOCALIZE[31208]</label>
             <onclick>Skin.ToggleSetting(AddRaitingTrakt)</onclick>
-            <selected>Skin.HasSetting(AddRaitingTrakt)</selected>
+            <selected>[Skin.HasSetting(AddRaitingTrakt) + !Skin.HasSetting(UseSimkl)]</selected>
 			<visible>Skin.HasSetting(UseBingieInfoDialog) + [Library.HasContent(Movies) | Library.HasContent(TVShows)]</visible>
         </control>
 		<!-- Enable details icons -->
@@ -1859,6 +1921,12 @@
             <param name="visible" value="true" />
         </include>
 		<include content="SkinSettings_ActionButton">
+            <param name="id" value="31472" />
+            <param name="label" value="31604" />
+            <param name="action" value="RunScript(script.skinshortcuts,type=manage&amp;menu=animehub)" />
+            <param name="visible" value="true" />
+        </include>
+		<include content="SkinSettings_ActionButton">
             <param name="id" value="31506" />
             <param name="label" value="31506" />
             <param name="action" value="RunScript(script.skinshortcuts,type=manage&amp;menu=newhub)" />
@@ -1877,12 +1945,6 @@
             <param name="visible" value="true" />
         </include>
 		<include content="SkinSettings_ActionButton">
-            <param name="id" value="31472" />
-            <param name="label" value="31472" />
-            <param name="action" value="RunScript(script.skinshortcuts,type=manage&amp;menu=musichub)" />
-            <param name="visible" value="true" />
-        </include>
-		<include content="SkinSettings_ActionButton">
             <param name="id" value="31383" />
             <param name="label" value="31383" />
             <param name="action" value="RunScript(script.skinshortcuts,type=manage&amp;menu=somethinghub)" />
@@ -1892,6 +1954,12 @@
             <param name="id" value="31250" />
             <param name="label" value="31250" />
             <param name="action" value="RunScript(script.skinshortcuts,type=manage&amp;menu=customhub)" />
+            <param name="visible" value="true" />
+        </include>
+		<include content="SkinSettings_ActionButton">
+            <param name="id" value="31613" />
+            <param name="label" value="31613" />
+            <param name="action" value="RunScript(script.skinshortcuts,type=manage&amp;menu=adulthub)" />
             <param name="visible" value="true" />
         </include>		
         <control type="label" id="31170">

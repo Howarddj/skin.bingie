@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- BINGIE -->
+<window id="1123">
+    <defaultcontrol always="true">77777</defaultcontrol>
+    <menucontrol>900</menucontrol>
+    <include>CustomBingieWinProps</include>
+    <include>BingieViews_WindowOpen_Fade</include>
+	<onload>Skin.TimerStart(spotlightanimation)</onload>
+    <onload>Skin.Reset(AdultPinEntry)</onload>
+    <onload condition="Skin.HasSetting(AdultHubPinLock) + !String.IsEmpty(Skin.String(AdultHubPin))">SetFocus(7777701)</onload>
+    <onunload>Skin.Reset(AdultPinEntry)</onunload>
+    <controls>
+		<include>Defs_TMDbBingieHelper_Loader</include>
+        <!-- fake go-to-fullscreen button -->
+        <control type="button" id="509">
+            <visible allowhiddenfocus="true">false</visible>
+            <onfocus>FullScreen</onfocus>
+        </control>
+        <include>GlobalBackground</include>
+        <!-- hidden submenu for count calculations -->
+        <include condition="!Skin.HasSetting(DisableAllSubmenus)">hiddenSubmenu</include>
+        <include>HomeBingie</include>
+        <!-- Adult hub PIN lock overlay (widgets and spotlight are hidden until the PIN is entered) -->
+        <control type="group">
+            <visible>!$EXP[AdultHubAccess]</visible>
+            <animation effect="fade" start="0" end="100" time="200">Visible</animation>
+            <animation effect="fade" start="100" end="0" delay="800" time="300">Hidden</animation>
+            <left>510</left>
+            <top>330</top>
+            <width>900</width>
+            <height>420</height>
+            <control type="label">
+                <left>0</left>
+                <top>0</top>
+                <width>900</width>
+                <height>70</height>
+                <align>center</align>
+                <font>font37</font>
+                <textcolor>$INFO[Skin.String(ButtonTextColor)]</textcolor>
+                <label>$LOCALIZE[31621]</label>
+            </control>
+            <control type="label">
+                <left>0</left>
+                <top>80</top>
+                <width>900</width>
+                <height>50</height>
+                <align>center</align>
+                <font>font16</font>
+                <textcolor>$INFO[Skin.String(ButtonTextColor)]</textcolor>
+                <label>$LOCALIZE[31622]</label>
+            </control>
+            <control type="label">
+                <left>0</left>
+                <top>140</top>
+                <width>900</width>
+                <height>50</height>
+                <align>center</align>
+                <font>font16</font>
+                <textcolor>ffff5555</textcolor>
+                <label>$LOCALIZE[31623]</label>
+                <visible>!String.IsEmpty(Skin.String(AdultPinEntry)) + !String.IsEqual(Skin.String(AdultPinEntry),Skin.String(AdultHubPin))</visible>
+            </control>
+            <control type="label">
+                <left>0</left>
+                <top>140</top>
+                <width>900</width>
+                <height>50</height>
+                <align>center</align>
+                <font>font16</font>
+                <textcolor>ff55dd55</textcolor>
+                <label>$LOCALIZE[31625]</label>
+                <visible>!String.IsEmpty(Skin.String(AdultPinEntry)) + String.IsEqual(Skin.String(AdultPinEntry),Skin.String(AdultHubPin))</visible>
+            </control>
+            <control type="button" id="7777701">
+                <left>250</left>
+                <top>230</top>
+                <width>400</width>
+                <height>80</height>
+                <align>center</align>
+                <aligny>center</aligny>
+                <font>font16</font>
+                <label>$LOCALIZE[31624]</label>
+                <texturefocus colordiffuse="$INFO[Skin.String(ButtonFocusColor)]" border="10">diffuse/panel.png</texturefocus>
+                <texturenofocus colordiffuse="33ffffff" border="10">diffuse/panel.png</texturenofocus>
+                <textcolor>$INFO[Skin.String(ButtonTextColor)]</textcolor>
+                <focusedcolor>$INFO[Skin.String(ButtonFocusTextColor)]</focusedcolor>
+                <onclick>Skin.Reset(AdultPinEntry)</onclick>
+                <onclick>Skin.SetNumeric(AdultPinEntry)</onclick>
+                <onclick condition="$EXP[AdultHubAccess]">AlarmClock(adultpinfocus,SetFocus(77777),00:00,silent)</onclick>
+                <onclick condition="!$EXP[AdultHubAccess]">SetFocus(7777701)</onclick>
+            </control>
+        </control>
+        <include condition="Skin.HasSetting(DebugGrid) | Skin.HasSetting(DebugInfo)">DebugInfo</include>
+	</controls>
+</window>

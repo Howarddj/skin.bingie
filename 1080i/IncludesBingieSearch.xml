@@ -287,42 +287,72 @@
             <item>
                 <label>$LOCALIZE[31337]</label>
                 <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trakt_trending&amp;tmdb_type=movie&amp;nextpage=false&amp;length=1</property>
-                <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
+                <visible>String.IsEmpty(Skin.String(CustomSearchTerm)) + !Skin.HasSetting(UseSimkl)</visible>
+            </item>
+			<item>
+                <label>$LOCALIZE[31337]</label>
+                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trending_day&amp;tmdb_type=movie&amp;nextpage=false&amp;length=1</property>
+                <visible>String.IsEmpty(Skin.String(CustomSearchTerm)) + Skin.HasSetting(UseSimkl)</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31328]</label>
                 <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trakt_trending&amp;tmdb_type=tv&amp;nextpage=false&amp;length=1</property>
-                <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
+                <visible>String.IsEmpty(Skin.String(CustomSearchTerm)) + !Skin.HasSetting(UseSimkl)</visible>
+            </item>
+			<item>
+                <label>$LOCALIZE[31328]</label>
+                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trending_day&amp;tmdb_type=tv&amp;nextpage=false&amp;length=1</property>
+                <visible>String.IsEmpty(Skin.String(CustomSearchTerm)) + Skin.HasSetting(UseSimkl)</visible>
             </item>
             <item>
                 <label>$LOCALIZE[31326]</label>
                 <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trakt_popular&amp;tmdb_type=movie&amp;nextpage=false&amp;length=1</property>
-                <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
+                <visible>String.IsEmpty(Skin.String(CustomSearchTerm)) + !Skin.HasSetting(UseSimkl)</visible>
+            </item>
+			<item>
+                <label>$LOCALIZE[31326]</label>
+                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=popular&amp;tmdb_type=movie&amp;nextpage=false&amp;length=1</property>
+                <visible>String.IsEmpty(Skin.String(CustomSearchTerm)) + Skin.HasSetting(UseSimkl)</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31319]</label>
                 <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trakt_popular&amp;tmdb_type=tv&amp;nextpage=false&amp;length=1</property>
-                <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
+                <visible>String.IsEmpty(Skin.String(CustomSearchTerm)) + !Skin.HasSetting(UseSimkl)</visible>
+            </item>
+			<item>
+                <label>$LOCALIZE[31319]</label>
+                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=popular&amp;tmdb_type=tv&amp;nextpage=false&amp;length=1</property>
+                <visible>String.IsEmpty(Skin.String(CustomSearchTerm)) + Skin.HasSetting(UseSimkl)</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31313]</label>
                 <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trakt_mostplayed&amp;tmdb_type=movie&amp;nextpage=false&amp;length=1</property>
-                <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
+                <visible>String.IsEmpty(Skin.String(CustomSearchTerm)) + !Skin.HasSetting(UseSimkl)</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31314]</label>
                 <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trakt_mostplayed&amp;tmdb_type=tv&amp;nextpage=false&amp;length=1</property>
-                <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
+                <visible>String.IsEmpty(Skin.String(CustomSearchTerm)) + !Skin.HasSetting(UseSimkl)</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31315]</label>
                 <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trakt_mostviewers&amp;tmdb_type=movie&amp;nextpage=false&amp;length=1</property>
-                <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
+                <visible>String.IsEmpty(Skin.String(CustomSearchTerm)) + !Skin.HasSetting(UseSimkl)</visible>
+            </item>
+			<item>
+                <label>$LOCALIZE[31315]</label>
+                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trakt_mostviewers&amp;tmdb_type=movie&amp;nextpage=false&amp;length=1</property>
+                <visible>String.IsEmpty(Skin.String(CustomSearchTerm)) + Skin.HasSetting(UseSimkl)</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31316]</label>
                 <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trakt_mostviewers&amp;tmdb_type=tv&amp;nextpage=false&amp;length=1</property>
-                <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
+                <visible>String.IsEmpty(Skin.String(CustomSearchTerm)) + !Skin.HasSetting(UseSimkl)</visible>
+            </item>
+			<item>
+                <label>$LOCALIZE[31316]</label>
+                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trakt_mostviewers&amp;tmdb_type=tv&amp;nextpage=false&amp;length=1</property>
+                <visible>String.IsEmpty(Skin.String(CustomSearchTerm)) + Skin.HasSetting(UseSimkl)</visible>
             </item>			
         </content>
     </include>

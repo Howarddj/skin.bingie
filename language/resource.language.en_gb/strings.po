@@ -861,7 +861,7 @@ msgid "Use extra fanart"
 msgstr ""
 
 msgctxt "#31208"
-msgid "Replace 'Rate This Title' (local library) with 'Add Raiting' (Trakt)"
+msgid "Replace 'Rate This Title' (local library) with 'Add Rating'"
 msgstr ""
 
 msgctxt "#31209"
@@ -885,7 +885,7 @@ msgid "Select delay interval for auto trailers"
 msgstr ""
 
 msgctxt "#31214"
-msgid "Replace 'Add to My List' (local library) with 'Add/Remove Favorites' (Trakt)"
+msgid "Replace 'Add to My List' (local library) with 'Add/Remove Favorites'"
 msgstr ""
 
 msgctxt "#31215"
@@ -1307,7 +1307,7 @@ msgid "Bingie Episodes"
 msgstr ""
 
 msgctxt "#31319"
-msgid "Trakt Popular TV Shows"
+msgid "Popular TV Shows"
 msgstr ""
 
 msgctxt "#31320"
@@ -1335,7 +1335,7 @@ msgid "Show current weather"
 msgstr ""
 
 msgctxt "#31326"
-msgid "Trakt Popular Movies"
+msgid "Popular Movies"
 msgstr ""
 
 msgctxt "#31327"
@@ -1343,7 +1343,7 @@ msgid "Clearlogo/title position (except Bingie views)"
 msgstr ""
 
 msgctxt "#31328"
-msgid "Trakt Trending TV Shows"
+msgid "Trending TV Shows"
 msgstr ""
 
 msgctxt "#31329"
@@ -1379,7 +1379,7 @@ msgid "Most Voted TV Shows"
 msgstr ""
 
 msgctxt "#31337"
-msgid "Trakt Trending Movies"
+msgid "Trending Movies"
 msgstr ""
 
 msgctxt "#31338"
@@ -2376,4 +2376,184 @@ msgstr ""
 
 msgctxt "#31579"
 msgid "color for play icon"
+msgstr ""
+
+msgctxt "#31580"
+msgid "Hide switch profiles button in menu"
+msgstr ""
+
+msgctxt "#31581"
+msgid "Use Simkl"
+msgstr ""
+
+msgctxt "#31582"
+msgid "Simkl login (TMDb Bingie Helper)"
+msgstr ""
+
+msgctxt "#31584"
+msgid "Favourite"
+msgstr ""
+
+msgctxt "#31585"
+msgid "Add-On"
+msgstr ""
+
+msgctxt "#31586"
+msgid "Program"
+msgstr ""
+
+msgctxt "#31587"
+msgid "Video Add-On"
+msgstr ""
+
+msgctxt "#31588"
+msgid "Music Add-On"
+msgstr ""
+
+msgctxt "#31589"
+msgid "Picture Add-On"
+msgstr ""
+
+msgctxt "#31590"
+msgid "Live TV"
+msgstr ""
+
+msgctxt "#31591"
+msgid "Pictures"
+msgstr ""
+
+msgctxt "#31592"
+msgid "Live TV"
+msgstr ""
+
+msgctxt "#31593"
+msgid "Common"
+msgstr ""
+
+msgctxt "#31594"
+msgid "Video Library"
+msgstr ""
+
+msgctxt "#31595"
+msgid "Music Library"
+msgstr ""
+
+msgctxt "#31596"
+msgid "Playlist"
+msgstr ""
+
+msgctxt "#31597"
+msgid "Update video library"
+msgstr ""
+
+msgctxt "#31598"
+msgid "Update audio library"
+msgstr ""
+
+msgctxt "#31599"
+msgid "Kodi Command"
+msgstr ""
+
+msgctxt "#31600"
+msgid "Clean video library"
+msgstr ""
+
+msgctxt "#31601"
+msgid "Clean audio library"
+msgstr ""
+
+msgctxt "#31602"
+msgid "Sources"
+msgstr ""
+
+msgctxt "#31603"
+msgid "Anime"
+msgstr ""
+
+msgctxt "#31604"
+msgid "Customize anime hub"
+msgstr ""
+
+msgctxt "#31605"
+msgid "Trending anime"
+msgstr ""
+
+msgctxt "#31606"
+msgid "Top rated anime"
+msgstr ""
+
+msgctxt "#31607"
+msgid "Anime movies"
+msgstr ""
+
+msgctxt "#31608"
+msgid "Recently added anime"
+msgstr ""
+
+msgctxt "#31610"
+msgid "Tracking service"
+msgstr ""
+
+msgctxt "#31612"
+msgid "Adult"
+msgstr ""
+
+msgctxt "#31613"
+msgid "Customize adult hub"
+msgstr ""
+
+msgctxt "#31614"
+msgid "Hub Visibility"
+msgstr ""
+
+msgctxt "#31615"
+msgid "Show anime hub in main menu"
+msgstr ""
+
+msgctxt "#31616"
+msgid "Show adult hub in main menu"
+msgstr ""
+
+msgctxt "#31617"
+msgid "Adult hub PIN lock"
+msgstr ""
+
+msgctxt "#31618"
+msgid "Set adult hub PIN (4 digits)"
+msgstr ""
+
+msgctxt "#31619"
+msgid "PIN set"
+msgstr ""
+
+msgctxt "#31620"
+msgid "Not set"
+msgstr ""
+
+msgctxt "#31621"
+msgid "Adult hub locked"
+msgstr ""
+
+msgctxt "#31622"
+msgid "Enter your 4 digit PIN to view this hub"
+msgstr ""
+
+msgctxt "#31623"
+msgid "Incorrect PIN"
+msgstr ""
+
+msgctxt "#31624"
+msgid "Enter PIN"
+msgstr ""
+
+msgctxt "#31625"
+msgid "PIN correct"
+msgstr ""
+
+msgctxt "#31626"
+msgid "Logged in"
+msgstr ""
+
+msgctxt "#31627"
+msgid "Not logged in"
 msgstr ""

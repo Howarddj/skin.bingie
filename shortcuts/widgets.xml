@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Bingie: widget picker contents (ported from v2 overrides.xml <widget-groupings>) -->
+<widgets>
+
+  <group name="video" label="$LOCALIZE[31594]">
+    <widget name="video-library" label="$LOCALIZE[31594]" type="videos" target="videos" browse="true" icon="DefaultVideo.png">
+      <path>library://video/</path>
+    </widget>
+    <group name="video-playlists" label="$LOCALIZE[31596]">
+      <content source="playlists" target="videos" />
+    </group>
+    <group name="video-addons" label="$LOCALIZE[31587]">
+      <content source="addons" target="videos" />
+    </group>
+    <group name="video-sources" label="$LOCALIZE[31602]">
+      <content source="sources" target="videos" />
+    </group>
+  </group>
+
+  <group name="music" label="$LOCALIZE[31595]">
+    <widget name="music-library" label="$LOCALIZE[31595]" type="music" target="music" browse="true" icon="DefaultMusicSongs.png">
+      <path>library://music/</path>
+    </widget>
+    <group name="music-playlists" label="$LOCALIZE[31596]">
+      <content source="playlists" target="music" />
+    </group>
+    <group name="music-addons" label="$LOCALIZE[31588]">
+      <content source="addons" target="music" />
+    </group>
+    <group name="music-sources" label="$LOCALIZE[31602]">
+      <content source="sources" target="music" />
+    </group>
+  </group>
+
+  <group name="pictures" label="$LOCALIZE[31591]">
+    <content source="sources" target="pictures" />
+  </group>
+
+  <group name="addons" label="$LOCALIZE[31585]">
+    <group name="addons-video" label="$LOCALIZE[31587]">
+      <content source="addons" target="videos" />
+    </group>
+    <group name="addons-audio" label="$LOCALIZE[31588]">
+      <content source="addons" target="music" />
+    </group>
+    <group name="addons-image" label="$LOCALIZE[31589]">
+      <content source="addons" target="pictures" />
+    </group>
+    <group name="addons-program" label="$LOCALIZE[31586]">
+      <content source="addons" target="executable" />
+    </group>
+    <widget name="addon-programs" label="$LOCALIZE[10001]" type="program" target="programs" icon="defaultaddonprogram.png">
+      <path>addons://sources/executable</path>
+    </widget>
+    <widget name="addon-videos" label="$LOCALIZE[1037]" type="video" target="videos" icon="defaultaddonvideo.png">
+      <path>addons://sources/video</path>
+    </widget>
+    <widget name="addon-music" label="$LOCALIZE[1038]" type="music" target="music" icon="defaultaddonmusic.png">
+      <path>addons://sources/audio</path>
+    </widget>
+    <widget name="addon-pictures" label="$LOCALIZE[1039]" type="picture" target="pictures" icon="defaultaddonpicture.png">
+      <path>addons://sources/image</path>
+    </widget>
+  </group>
+
+</widgets>

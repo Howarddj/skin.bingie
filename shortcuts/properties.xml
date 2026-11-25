@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Bingie: Skin Shortcuts v3 properties.
+     Replaces the v2 script.bingie.toolbox "setskinshortcutsproperty" pickers (buttons 31507, 315071, 31028,
+     31468, 581, 580, 21427). The dialog list items now expose "<property>Label" (e.g. widgetStyleLabel). -->
+<properties>
+
+  <!-- Widget style (hub / home widgets) -->
+  <property name="widgetStyle" type="options">
+    <options>
+      <option value="default" label="$LOCALIZE[571]" />
+      <option value="poster" label="Poster" />
+      <option value="square" label="Square" />
+      <option value="landscape" label="Landscape" />
+    </options>
+  </property>
+
+  <!-- Search list layout (searchmenu / tmdbsearchmenu) -->
+  <property name="layout" type="options">
+    <options>
+      <option value="PosterPanelBingie" label="Poster" />
+      <option value="SquarePosterPanelBingie" label="Square" />
+      <option value="ThumbsViewBingie" label="Thumbs" />
+    </options>
+  </property>
+
+  <!-- Tag overlay on widgets -->
+  <property name="widgetTags" type="options">
+    <options>
+      <option value="enable" label="Enabled" />
+      <option value="disable" label="Disabled" />
+    </options>
+  </property>
+
+  <property name="widgetTarget" type="options">
+    <options>
+      <option value="videos" label="Videos" />
+      <option value="music" label="Music" />
+      <option value="pictures" label="Pictures" />
+      <option value="programs" label="Programs" />
+    </options>
+  </property>
+
+  <property name="widgetSortBy" type="options">
+    <options>
+      <option value="userpreference" label="$LOCALIZE[571]" />
+      <option value="title" label="Title" />
+      <option value="year" label="Year" />
+      <option value="rating" label="Rating" />
+      <option value="dateadded" label="Date added" />
+      <option value="lastplayed" label="Last played" />
+      <option value="playcount" label="Play count" />
+      <option value="runtime" label="Runtime" />
+      <option value="random" label="Random" />
+    </options>
+  </property>
+
+  <property name="widgetSortOrder" type="options">
+    <options>
+      <option value="ascending" label="Ascending" />
+      <option value="descending" label="Descending" />
+    </options>
+  </property>
+
+  <property name="widgetLimit" type="number" />
+
+  <buttons>
+    <button id="31507"  property="layout"          heading="$LOCALIZE[31507]" showNone="false" />
+    <button id="315071" property="widgetStyle"     heading="$LOCALIZE[31507]" showNone="false" />
+    <button id="31028"  property="widgetTags"      heading="$LOCALIZE[31028]" showNone="false" />
+    <button id="31468"  property="widgetTarget"    heading="$LOCALIZE[31468]" showNone="false" />
+    <button id="581"    property="widgetSortBy"    heading="$LOCALIZE[581]"   showNone="false" />
+    <button id="580"    property="widgetSortOrder" heading="$LOCALIZE[580]"   showNone="false" />
+    <button id="21427"  property="widgetLimit"     heading="$LOCALIZE[21427]" />
+    <!-- Widget picker (hub and home widget menus) -->
+    <button id="309"    property="widget"          type="widget" />
+  </buttons>
+
+</properties>

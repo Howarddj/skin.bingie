@@ -267,7 +267,7 @@
     <include name="Trakt_Hor">
         <control type="group">
             <visible>!String.IsEmpty(Control.GetLabel(699707)) + !String.IsEqual(Container(17195).ListItem.Property(Trakt_Rating),0.0)</visible>
-			<visible>Skin.HasSetting(ratings_Trakt) + Skin.HasSetting(EnableRatings)</visible>
+			<visible>Skin.HasSetting(ratings_Trakt) + Skin.HasSetting(EnableRatings) + !Skin.HasSetting(UseSimkl)</visible>
             <width>42</width>
             <height>74</height>
             <right>0</right>
@@ -295,7 +295,7 @@
 		</control>
             <control type="label" id="699707">
 				<visible>!String.IsEmpty(Container(17195).ListItem.Property(Trakt_Rating)) + !String.IsEqual(Container(17195).ListItem.Property(Trakt_Rating),0.0)</visible>
-				<visible>Skin.HasSetting(ratings_Trakt) + Skin.HasSetting(EnableRatings)</visible>
+				<visible>Skin.HasSetting(ratings_Trakt) + Skin.HasSetting(EnableRatings) + !Skin.HasSetting(UseSimkl)</visible>
                 <posy>2</posy>
 				<width>auto</width>
 				<height></height>
@@ -1244,7 +1244,7 @@
 				<control type="image">
                 <visible>!Skin.HasSetting(PreferWhiteFooter)</visible>
 				<visible>!String.IsEmpty(Control.GetLabel(2777125)) + !String.IsEqual(Container(17195).ListItem.Property(Trakt_Rating),0.0)</visible>
-				<visible>Skin.HasSetting(ratings_Trakt) + Skin.HasSetting(EnableRatings)</visible>
+				<visible>Skin.HasSetting(ratings_Trakt) + Skin.HasSetting(EnableRatings) + !Skin.HasSetting(UseSimkl)</visible>
                 <width>42</width>
                 <height>42</height>
 				<bottom>20</bottom>
@@ -1257,7 +1257,7 @@
 				<control type="image">
                 <visible>!String.IsEmpty(Control.GetLabel(2777125)) + !String.IsEqual(Container(17195).ListItem.Property(Trakt_Rating),0.0)</visible>
                 <visible>Skin.HasSetting(PreferWhiteFooter)</visible>
-				<visible>Skin.HasSetting(ratings_Trakt) + Skin.HasSetting(EnableRatings)</visible>
+				<visible>Skin.HasSetting(ratings_Trakt) + Skin.HasSetting(EnableRatings) + !Skin.HasSetting(UseSimkl)</visible>
                 <width>42</width>
                 <height>42</height>
 				<bottom>20</bottom>
@@ -1269,7 +1269,7 @@
 				
 				<control type="label" id="2777125">
 				<visible>!String.IsEmpty(Container(17195).ListItem.Property(Trakt_Rating)) + !String.IsEqual(Container(17195).ListItem.Property(Trakt_Rating),0.0)</visible>
-				<visible>Skin.HasSetting(ratings_Trakt) + Skin.HasSetting(EnableRatings)</visible>
+				<visible>Skin.HasSetting(ratings_Trakt) + Skin.HasSetting(EnableRatings) + !Skin.HasSetting(UseSimkl)</visible>
                 <posy>37</posy>
 				<width>auto</width>
 				<height></height>
@@ -1485,7 +1485,7 @@
 				<control type="image">
                 <visible>!Skin.HasSetting(PreferWhiteFooter)</visible>
 				<visible>!String.IsEmpty(Control.GetLabel(2777125)) + !String.IsEqual(Container(17195).ListItem.Property(Trakt_Rating),0.0)</visible>
-				<visible>Skin.HasSetting(ratings_Trakt)</visible>
+				<visible>Skin.HasSetting(ratings_Trakt) + !Skin.HasSetting(UseSimkl)</visible>
                 <width>42</width>
                 <height>42</height>
 				<bottom>20</bottom>
@@ -1498,7 +1498,7 @@
 				<control type="image">
                 <visible>!String.IsEmpty(Control.GetLabel(2777125)) + !String.IsEqual(Container(17195).ListItem.Property(Trakt_Rating),0.0)</visible>
                 <visible>Skin.HasSetting(PreferWhiteFooter)</visible>
-				<visible>Skin.HasSetting(ratings_Trakt)</visible>
+				<visible>Skin.HasSetting(ratings_Trakt) + !Skin.HasSetting(UseSimkl)</visible>
 				<width>42</width>
                 <height>42</height>
 				<bottom>20</bottom>
@@ -1511,7 +1511,7 @@
 				<!-- Trakt VD label -->
 				<control type="label" id="2777125">
 				<visible>!String.IsEmpty(Container(17195).ListItem.Property(Trakt_Rating)) + !String.IsEqual(Container(17195).ListItem.Property(Trakt_Rating),0.0)</visible>
-				<visible>Skin.HasSetting(ratings_Trakt)</visible>
+				<visible>Skin.HasSetting(ratings_Trakt) + !Skin.HasSetting(UseSimkl)</visible>
                 <posy>37</posy>
 				<width>auto</width>
 				<height></height>

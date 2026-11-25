@@ -2,17 +2,23 @@
 <!-- BINGIE: Skin Shortcuts v3 menus (generated from v2 *.DATA.xml defaults; stage 1) -->
 <menus>
   <menu name="mainmenu" container="900">
-    <item name="137">
+    <defaults>
+        <!-- v2 globaloverride: after the item action, flush widget props; if the entry is already the loaded one, close the submenu and refocus -->
+        <action when="after">SetProperty(flushWidgetProps,1,Home)</action>
+        <action when="after" condition="$EXP[IsKnownMenuEntryPath]">ClearProperty(ShowViewSubMenu,Home)</action>
+        <action when="after" condition="$EXP[IsKnownMenuEntryPath]">SetFocus($VAR[MenuEntryOverrideFocus])</action>
+    </defaults>
+    <item name="search">
         <label>$LOCALIZE[137]</label>
         <action>ActivateWindow(1109,return)</action>
         <icon>shortcuts/search.png</icon>
     </item>
-    <item name="10000">
+    <item name="home">
         <label>$LOCALIZE[10000]</label>
         <action>ActivateWindow(home,return)</action>
         <icon>shortcuts/home.png</icon>
     </item>
-    <item name="31227">
+    <item name="new">
         <label>$LOCALIZE[31227]</label>
         <action>ActivateWindow(1112,return)</action>
         <icon>shortcuts/new.png</icon>
@@ -27,12 +33,24 @@
         <action>ActivateWindow(1111,return)</action>
         <icon>shortcuts/clapperboard.png</icon>
     </item>
-    <item name="31025">
+    <item name="anime">
+        <label>$LOCALIZE[31603]</label>
+        <action>ActivateWindow(1120,return)</action>
+        <icon>shortcuts/tv.png</icon>
+        <visible>!Skin.HasSetting(HideAnimeHub)</visible>
+    </item>
+    <item name="adult">
+        <label>$LOCALIZE[31612]</label>
+        <action>ActivateWindow(1123,return)</action>
+        <icon>shortcuts/widget.png</icon>
+        <visible>Skin.HasSetting(ShowAdultHub)</visible>
+    </item>
+    <item name="categories">
         <label>$LOCALIZE[31025]</label>
         <action>ActivateWindow(1119,return)</action>
         <icon>shortcuts/categories.png</icon>
     </item>
-    <item name="31534">
+    <item name="mylist">
         <label>$LOCALIZE[31534]</label>
         <action>ActivateWindow(1114,return)</action>
         <icon>shortcuts/mylist.png</icon>
@@ -40,6 +58,9 @@
   </menu>
 
   <menu name="powermenu">
+    <defaults>
+        <action when="before" condition="Window.IsActive(DialogButtonMenu.xml)">Dialog.Close(all,true)</action>
+    </defaults>
     <item name="5">
         <label>$LOCALIZE[5]</label>
         <action>ActivateWindow(Settings)</action>
@@ -83,6 +104,8 @@
         <action>DefaultSearch-TvShows</action>
     </item>
     <item name="20360">
+        <property name="layout">ThumbsViewBingie</property>
+        <property name="widgetTags">enable</property>
         <label>$LOCALIZE[20360]</label>
         <action>DefaultSearch-Episodes</action>
     </item>
@@ -95,83 +118,87 @@
     </item>
   </menu>
 
-  <menu name="moviehub">
+  <menu name="moviehub" type="widgets">
     <item name="defmoviehubname">
         <label>$VAR[DefMovieHubName]</label>
-        <action>$VAR[DefMovieHubContent]</action>
+        <property name="widgetPath">$VAR[DefMovieHubContent]</property>
     </item>
     <item name="defmoviehub1name">
         <label>$VAR[DefMovieHub1Name]</label>
-        <action>$VAR[DefMovieHub1Content]</action>
+        <property name="widgetPath">$VAR[DefMovieHub1Content]</property>
     </item>
     <item name="defmoviehub2name">
         <label>$VAR[DefMovieHub2Name]</label>
-        <action>$VAR[DefMovieHub2Content]</action>
+        <property name="widgetPath">$VAR[DefMovieHub2Content]</property>
     </item>
   </menu>
 
-  <menu name="tvshowhub">
+  <menu name="tvshowhub" type="widgets">
     <item name="deftvshowhubname">
         <label>$VAR[DefTVShowHubName]</label>
-        <action>$VAR[DefTVShowHubContent]</action>
+        <property name="widgetPath">$VAR[DefTVShowHubContent]</property>
     </item>
     <item name="deftvshowhub1name">
         <label>$VAR[DefTVShowHub1Name]</label>
-        <action>$VAR[DefTVShowHub1Content]</action>
+        <property name="widgetPath">$VAR[DefTVShowHub1Content]</property>
     </item>
     <item name="deftvshowhub2name">
         <label>$VAR[DefTVShowHub2Name]</label>
-        <action>$VAR[DefTVShowHub2Content]</action>
+        <property name="widgetPath">$VAR[DefTVShowHub2Content]</property>
     </item>
   </menu>
 
-  <menu name="newhub">
+  <menu name="newhub" type="widgets">
     <item name="defnewhubname">
         <label>$VAR[DefNewHubName]</label>
-        <action>$VAR[DefNewHubContent]</action>
+        <property name="widgetPath">$VAR[DefNewHubContent]</property>
     </item>
     <item name="defnewhub1name">
         <label>$VAR[DefNewHub1Name]</label>
-        <action>$VAR[DefNewHub1Content]</action>
+        <property name="widgetPath">$VAR[DefNewHub1Content]</property>
     </item>
     <item name="defnewhub2name">
         <label>$VAR[DefNewHub2Name]</label>
-        <action>$VAR[DefNewHub2Content]</action>
+        <property name="widgetPath">$VAR[DefNewHub2Content]</property>
         <visible>!Library.HasContent(Movies) + !Library.HasContent(TVShows)</visible>
     </item>
     <item name="defnewhub3name">
         <label>$VAR[DefNewHub3Name]</label>
-        <action>$VAR[DefNewHub3Content]</action>
+        <property name="widgetPath">$VAR[DefNewHub3Content]</property>
         <visible>!Library.HasContent(Movies) + !Library.HasContent(TVShows)</visible>
     </item>
   </menu>
 
-  <menu name="musichub">
-    <item name="defmusichub3name">
-        <label>$VAR[DefMusicHub3Name]</label>
-        <action>special://skin/extras/widgetplaylists/recentlyaddedalbums.xsp</action>
+  <menu name="animehub" type="widgets">
+    <item name="anime1">
+        <label>$VAR[DefAnimeHubName]</label>
+        <property name="widgetPath">$VAR[DefAnimeHubContent]</property>
     </item>
-    <item name="31131">
-        <label>$LOCALIZE[31131]</label>
-        <action>special://skin/extras/widgetplaylists/recentlyaddedartists.xsp</action>
+    <item name="anime2">
+        <label>$VAR[DefAnimeHub1Name]</label>
+        <property name="widgetPath">$VAR[DefAnimeHub1Content]</property>
     </item>
-    <item name="31211">
-        <label>$LOCALIZE[31211]</label>
-        <action>special://skin/extras/widgetplaylists/recentlyaddedsongs.xsp</action>
+    <item name="anime3">
+        <label>$VAR[DefAnimeHub2Name]</label>
+        <property name="widgetPath">$VAR[DefAnimeHub2Content]</property>
     </item>
   </menu>
 
-  <menu name="mylisthub">
+  <menu name="mylisthub" type="widgets">
     <item name="31534">
         <label>$LOCALIZE[31534]</label>
-        <action>$VAR[Path_MyList]</action>
+        <property name="widgetPath">$VAR[Path_MyList]</property>
     </item>
   </menu>
 
-  <menu name="somethinghub">
+  <menu name="customhub" type="widgets"/>
+
+  <menu name="adulthub" type="widgets"/>
+
+  <menu name="somethinghub" type="widgets">
     <item name="defsomethinghubname">
         <label>$VAR[DefSomethingHubName]</label>
-        <action>$VAR[DefSomethingHubContent]</action>
+        <property name="widgetPath">$VAR[DefSomethingHubContent]</property>
     </item>
   </menu>
 
@@ -312,33 +339,33 @@
   <submenu name="home.widgets" type="widgets">
     <item name="defwidgetname">
         <label>$VAR[DefWidgetName]</label>
-        <action>$VAR[DefWidgetContent]</action>
+        <property name="widgetPath">$VAR[DefWidgetContent]</property>
     </item>
     <item name="defwidget1name">
         <label>$VAR[DefWidget1Name]</label>
-        <action>$VAR[DefWidget1Content]</action>
+        <property name="widgetPath">$VAR[DefWidget1Content]</property>
     </item>
     <item name="defwidget2name">
         <label>$VAR[DefWidget2Name]</label>
-        <action>$VAR[DefWidget2Content]</action>
+        <property name="widgetPath">$VAR[DefWidget2Content]</property>
     </item>
     <item name="defwidget3name">
         <label>$VAR[DefWidget3Name]</label>
-        <action>$VAR[DefWidget3Content]</action>
+        <property name="widgetPath">$VAR[DefWidget3Content]</property>
     </item>
     <item name="defwidget4name">
         <label>$VAR[DefWidget4Name]</label>
-        <action>$VAR[DefWidget4Content]</action>
+        <property name="widgetPath">$VAR[DefWidget4Content]</property>
     </item>
     <item name="defwidget5name">
         <label>$VAR[DefWidget5Name]</label>
-        <action>$VAR[DefWidget5Content]</action>
+        <property name="widgetPath">$VAR[DefWidget5Content]</property>
     </item>
   </submenu>
 
 
   <groupings>
-    <group name="common" label="$LOCALIZE[32029]">
+    <group name="common" label="$LOCALIZE[31593]">
       <shortcut name="137-activatewindow-1109-return" label="$LOCALIZE[137]" icon="shortcuts/search.png">
         <action>ActivateWindow(1109,return)</action>
       </shortcut>
@@ -366,19 +393,20 @@
       <shortcut name="31252-activatewindow-1113-return" label="$LOCALIZE[31252]" icon="shortcuts/widget.png">
         <action>ActivateWindow(1113,return)</action>
       </shortcut>
-      <shortcut name="32022-activatewindow-1116-return" label="$LOCALIZE[32022]" icon="shortcuts/antenna.png">
-        <action>ActivateWindow(1116,return)</action>
-        <visible>PVR.HasTVChannels | PVR.HasRadioChannels</visible>
+      <shortcut name="adult-activatewindow-1123-return" label="$LOCALIZE[31612]" icon="shortcuts/widget.png">
+        <action>ActivateWindow(1123,return)</action>
       </shortcut>
-      <shortcut name="2-activatewindow-1120-return" label="$LOCALIZE[2]" icon="shortcuts/music.png">
+      <shortcut name="32022-activatewindow-1116-return" label="$LOCALIZE[31592]" icon="shortcuts/antenna.png" visible="PVR.HasTVChannels | PVR.HasRadioChannels">
+        <action>ActivateWindow(1116,return)</action>
+      </shortcut>
+      <shortcut name="anime-activatewindow-1120-return" label="$LOCALIZE[31603]" icon="shortcuts/tv.png">
         <action>ActivateWindow(1120,return)</action>
-        <visible>Library.HasContent(music)</visible>
       </shortcut>
       <shortcut name="12600-activatewindow-weather" label="$LOCALIZE[12600]" icon="shortcuts/weather.png">
         <action>ActivateWindow(Weather)</action>
       </shortcut>
     </group>
-    <group name="group-32030" label="$LOCALIZE[32030]">
+    <group name="group-32030" label="$LOCALIZE[31594]">
       <shortcut name="1037-activatewindow-videos-addons-return" label="$LOCALIZE[1037]" icon="DefaultAddonVideo.png">
         <action>ActivateWindow(Videos,Addons,return)</action>
       </shortcut>
@@ -387,7 +415,7 @@
       <content source="addons" target="video" />
       <content source="sources" target="video" />
     </group>
-    <group name="group-32031" label="$LOCALIZE[32031]">
+    <group name="group-32031" label="$LOCALIZE[31595]">
       <shortcut name="1038-activatewindow-musiclibrary-addons-" label="$LOCALIZE[1038]" icon="defaultaddonmusic.png">
         <action>ActivateWindow(MusicLibrary,Addons,return)</action>
       </shortcut>
@@ -396,11 +424,11 @@
       <content source="addons" target="music" />
       <content source="sources" target="music" />
     </group>
-    <group name="group-32017" label="$LOCALIZE[32017]">
+    <group name="group-32017" label="$LOCALIZE[31590]">
       <content source="pvr" target="tv" />
       <content source="pvr" target="radio" />
     </group>
-    <group name="group-32020" label="$LOCALIZE[32020]">
+    <group name="group-32020" label="$LOCALIZE[31591]">
       <shortcut name="10002-activatewindow-pictures-return" label="$LOCALIZE[10002]" icon="defaultaddonpicture.png">
         <action>ActivateWindow(Pictures,return)</action>
       </shortcut>
@@ -414,13 +442,12 @@
         <action>ActivateWindow(Games,return)</action>
       </shortcut>
     </group>
-    <group name="group-32007" label="$LOCALIZE[32007]">
+    <group name="group-32007" label="$LOCALIZE[31585]">
       <shortcut name="10001-activatewindow-programs-addons-ret" label="$LOCALIZE[10001]" icon="defaultaddonprogram.png">
         <action>ActivateWindow(Programs,Addons,return)</action>
       </shortcut>
-      <shortcut name="20244-activatewindow-programs-androidapp" label="$LOCALIZE[20244]" icon="defaultaddonprogram.png">
+      <shortcut name="20244-activatewindow-programs-androidapp" label="$LOCALIZE[20244]" icon="defaultaddonprogram.png" visible="System.Platform.Android">
         <action>ActivateWindow(Programs,androidapp://sources/apps/,return)</action>
-        <visible>System.Platform.Android</visible>
       </shortcut>
       <shortcut name="1037-activatewindow-videos-addons-return" label="$LOCALIZE[1037]" icon="defaultaddonvideo.png">
         <action>ActivateWindow(Videos,Addons,return)</action>
@@ -436,13 +463,13 @@
       <content source="addons" target="music" />
       <content source="addons" target="pictures" />
     </group>
-    <group name="group-32006" label="$LOCALIZE[32006]">
+    <group name="group-32006" label="$LOCALIZE[31584]">
       <shortcut name="10134-activatewindow-favouritesbrowser" label="$LOCALIZE[10134]" icon="defaultaddonfavourites.png">
         <action>ActivateWindow(FavouritesBrowser)</action>
       </shortcut>
       <content source="favourites" />
     </group>
-    <group name="commands" label="$LOCALIZE[32054]">
+    <group name="commands" label="$LOCALIZE[31599]">
       <shortcut name="20077-activatewindow-skinsettings" label="$LOCALIZE[20077]" icon="common/skin-settings.png">
         <action>ActivateWindow(SkinSettings)</action>
       </shortcut>
@@ -485,16 +512,16 @@
       <shortcut name="13014-minimize" label="$LOCALIZE[13014]" icon="common/minimize.png">
         <action>Minimize</action>
       </shortcut>
-      <shortcut name="32046-updatelibrary-video" label="$LOCALIZE[32046]" icon="common/update-video.png">
+      <shortcut name="32046-updatelibrary-video" label="$LOCALIZE[31597]" icon="common/update-video.png">
         <action>UpdateLibrary(video)</action>
       </shortcut>
-      <shortcut name="32047-updatelibrary-music" label="$LOCALIZE[32047]" icon="common/update-audio.png">
+      <shortcut name="32047-updatelibrary-music" label="$LOCALIZE[31598]" icon="common/update-audio.png">
         <action>UpdateLibrary(music)</action>
       </shortcut>
-      <shortcut name="32055-cleanlibrary-video" label="$LOCALIZE[32055]" icon="common/clean-video.png">
+      <shortcut name="32055-cleanlibrary-video" label="$LOCALIZE[31600]" icon="common/clean-video.png">
         <action>CleanLibrary(video)</action>
       </shortcut>
-      <shortcut name="32056-cleanlibrary-music" label="$LOCALIZE[32056]" icon="common/clean-audio.png">
+      <shortcut name="32056-cleanlibrary-music" label="$LOCALIZE[31601]" icon="common/clean-audio.png">
         <action>CleanLibrary(music)</action>
       </shortcut>
       <shortcut name="20150-alarmclock-shutdowntimer-shutdown" label="$LOCALIZE[20150]" icon="common/shutdown-timer.png">
@@ -512,9 +539,9 @@
       <shortcut name="14111-activatewindow-eventlog" label="$LOCALIZE[14111]" icon="common/toggle-debug.png">
         <action>ActivateWindow(eventlog)</action>
       </shortcut>
-      <shortcut name="31217-reboottoandroid" label="$LOCALIZE[31217]" icon="common/android.png">
-        <action>RebootToAndroid</action>
-        <visible>System.Platform.Linux</visible>
+      <shortcut name="31217-reboottoandroid" label="$LOCALIZE[31217]" icon="common/android.png" visible="System.Platform.Linux">
+        <action>System.ExecWait("/usr/sbin/rebootfromnand")</action>
+        <action>Reset()</action>
       </shortcut>
     </group>
     <group name="search" label="$LOCALIZE[137]">
@@ -585,7 +612,10 @@
   </groupings>
 
   <dialogs>
-    <!-- TODO stage 2: one <subdialog> per extra widget list used by Custom_1106 / dialog -->
+    <!-- The "Widgets" button opens that item's own widget list ({item}.widgets), which the Widgets template iterates -->
+    <subdialog buttonID="406" mode="widgets" setFocus="309">
+      <onclose action="menu" menu="{item}.widgets" />
+    </subdialog>
   </dialogs>
 
   <overrides>

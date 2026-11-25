@@ -1307,8 +1307,8 @@ msgid "Bingie Episodes"
 msgstr ""
 
 msgctxt "#31319"
-msgid "Trakt Popular TV Shows"
-msgstr "Programas de TV populares en Trakt"
+msgid "Popular TV Shows"
+msgstr "Programas de TV populares"
 
 msgctxt "#31320"
 msgid "Enable Top 250 sublabel on video info"
@@ -1335,16 +1335,16 @@ msgid "Show current weather"
 msgstr "Mostrar clima actual"
 
 msgctxt "#31326"
-msgid "Trakt Popular Movies"
-msgstr "Películas populares en Trakt"
+msgid "Popular Movies"
+msgstr "Películas populares"
 
 msgctxt "#31327"
 msgid "Clearlogo/title position (except Bingie views)"
 msgstr "Posición de clearlogo/título (excepto vistas Bingie)"
 
 msgctxt "#31328"
-msgid "Trakt Trending TV Shows"
-msgstr "Programas de TV en tendencia en Trakt"
+msgid "Trending TV Shows"
+msgstr "Programas de TV en tendencia"
 
 msgctxt "#31329"
 msgid "Top left"
@@ -1379,8 +1379,8 @@ msgid "Most Voted TV Shows"
 msgstr "Programas de TV más votados"
 
 msgctxt "#31337"
-msgid "Trakt Trending Movies"
-msgstr "Películas en tendencia en Trakt"
+msgid "Trending Movies"
+msgstr "Películas en tendencia"
 
 msgctxt "#31338"
 msgid "Prefer white ratings and studio logo"

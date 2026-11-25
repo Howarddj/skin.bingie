@@ -674,8 +674,8 @@
 			<top>10</top>
 			<height>50</height>
 			<itemgap>15</itemgap>
-            <include condition="Skin.HasSetting(details_row_thumbs) + !Skin.HasSetting(AddRaitingTrakt)">Thumbs_Up_Details_Row</include>
-			<include condition="Skin.HasSetting(details_row_thumbs) + !Skin.HasSetting(AddRaitingTrakt)">Thumbs_Down_Details_Row</include>
+            <include condition="Skin.HasSetting(details_row_thumbs) + [!Skin.HasSetting(AddRaitingTrakt) | Skin.HasSetting(UseSimkl)]">Thumbs_Up_Details_Row</include>
+			<include condition="Skin.HasSetting(details_row_thumbs) + [!Skin.HasSetting(AddRaitingTrakt) | Skin.HasSetting(UseSimkl)]">Thumbs_Down_Details_Row</include>
 			<include condition="Skin.HasSetting(details_row_new)">New_Tag_Details_Row</include>
             <include condition="Skin.HasSetting(details_row_rating)">Percentage_Rating_Details_Row</include>
 			<include condition="Skin.HasSetting(details_row_year)">Year_Premiered_PVRTime_Details_Row</include>
@@ -1636,7 +1636,7 @@
             
 		<!-- Logo / user profile button -->
         <control type="group">
-                <visible>$EXP[IsMainMenuOpened]</visible>
+                <visible>$EXP[IsMainMenuOpened] + !Skin.HasSetting(HideSwitchProfiles)</visible>
 				<include>Hide_Menu_Animations</include>
                 <top>54</top>
 				<left>20</left>
@@ -2397,10 +2397,13 @@
         <value condition="Window.IsActive(1112)">$VAR[DefSpotlightNewHubContent]</value>
         <!-- my hub -->
         <value condition="Window.IsActive(1113) + !String.IsEmpty(Skin.String(spotlightmyhub.path))">$INFO[Skin.String(spotlightmyhub.path)]</value>
-        <value condition="Window.IsActive(1113)"/>		
-		<!-- music hub -->
-        <value condition="Window.IsActive(1120) + !String.IsEmpty(Skin.String(spotlightmusic.path))">$INFO[Skin.String(spotlightmusic.path)]</value>
-        <value condition="Window.IsActive(1120)">special://skin/extras/widgetplaylists/randomsongs.xsp</value>
+        <value condition="Window.IsActive(1113)"/>
+        <!-- adult hub -->
+        <value condition="Window.IsActive(1123) + !String.IsEmpty(Skin.String(spotlightadulthub.path))">$INFO[Skin.String(spotlightadulthub.path)]</value>
+        <value condition="Window.IsActive(1123)"/>		
+		<!-- anime hub -->
+        <value condition="Window.IsActive(1120) + !String.IsEmpty(Skin.String(spotlightanime.path))">$INFO[Skin.String(spotlightanime.path)]</value>
+        <value condition="Window.IsActive(1120)">$VAR[DefSpotlightAnimeHubContent]</value>
     </variable>
 
 <!-- SPOTLIGHT IMAGE MAIN HOME--> 
@@ -4078,7 +4081,7 @@
         <value condition="Window.IsActive(1110)">$LOCALIZE[31566]</value>
         <value condition="Window.IsActive(1111)">$LOCALIZE[342]</value>
 		<value condition="Window.IsActive(1114)">[CAPITALIZE]$LOCALIZE[31534][/CAPITALIZE]</value>
-		<value condition="Window.IsActive(1120)">$LOCALIZE[2]</value>
+		<value condition="Window.IsActive(1120)">$LOCALIZE[31603]</value>
     </variable>
 	
 	<!-- View 527 SxxExx format -->
