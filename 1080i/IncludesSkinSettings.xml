@@ -355,6 +355,8 @@
                 <radioposy>5</radioposy>
                 <label>$PARAM[label]</label>
                 <onclick>RunScript(script.skinshortcuts,type=manage&amp;menu=$PARAM[menu])</onclick>
+                <onup>$PARAM[upid]</onup>
+                <ondown>$PARAM[downid]</ondown>
                 <onright>$PARAM[resetid]</onright>
                 <selected>Control.HasFocus($PARAM[id])</selected>
             </control>
@@ -378,6 +380,8 @@
                 <radioposy>10</radioposy>
                 <label>$LOCALIZE[31634]</label>
                 <onclick>RunScript(script.skinshortcuts,type=reset&amp;menu=$PARAM[menu]&amp;submenus=true)</onclick>
+                <onup>$PARAM[upresetid]</onup>
+                <ondown>$PARAM[downresetid]</ondown>
                 <onleft>$PARAM[id]</onleft>
                 <selected>Control.HasFocus($PARAM[resetid])</selected>
             </control>
@@ -1973,24 +1977,40 @@
             <param name="label" value="$LOCALIZE[31434]" />
             <param name="menu" value="moviehub" />
             <param name="resetid" value="31634" />
+            <param name="upid" value="31204" />
+            <param name="downid" value="31058" />
+            <param name="upresetid" value="31204" />
+            <param name="downresetid" value="31635" />
         </include>
 		<include content="SkinSettings_HubRow">
             <param name="id" value="31058" />
             <param name="label" value="$LOCALIZE[31058]" />
             <param name="menu" value="tvshowhub" />
             <param name="resetid" value="31635" />
+            <param name="upid" value="31434" />
+            <param name="downid" value="31472" />
+            <param name="upresetid" value="31634" />
+            <param name="downresetid" value="31636" />
         </include>
 		<include content="SkinSettings_HubRow">
             <param name="id" value="31472" />
             <param name="label" value="$LOCALIZE[31604]" />
             <param name="menu" value="animehub" />
             <param name="resetid" value="31636" />
+            <param name="upid" value="31058" />
+            <param name="downid" value="31506" />
+            <param name="upresetid" value="31635" />
+            <param name="downresetid" value="31637" />
         </include>
 		<include content="SkinSettings_HubRow">
             <param name="id" value="31506" />
             <param name="label" value="$LOCALIZE[31506]" />
             <param name="menu" value="newhub" />
             <param name="resetid" value="31637" />
+            <param name="upid" value="31472" />
+            <param name="downid" value="31491" />
+            <param name="upresetid" value="31636" />
+            <param name="downresetid" value="31491" />
         </include>
 		<include content="SkinSettings_ActionButton">
             <param name="id" value="31491" />
@@ -2003,36 +2023,60 @@
             <param name="label" value="$LOCALIZE[31166]" />
             <param name="menu" value="mylisthub" />
             <param name="resetid" value="31638" />
+            <param name="upid" value="31491" />
+            <param name="downid" value="31383" />
+            <param name="upresetid" value="31491" />
+            <param name="downresetid" value="31639" />
         </include>
 		<include content="SkinSettings_HubRow">
             <param name="id" value="31383" />
             <param name="label" value="$LOCALIZE[31383]" />
             <param name="menu" value="somethinghub" />
             <param name="resetid" value="31639" />
+            <param name="upid" value="31166" />
+            <param name="downid" value="31250" />
+            <param name="upresetid" value="31638" />
+            <param name="downresetid" value="31640" />
         </include>
 		<include content="SkinSettings_HubRow">
             <param name="id" value="31250" />
             <param name="label" value="$LOCALIZE[31250]" />
             <param name="menu" value="customhub" />
             <param name="resetid" value="31640" />
+            <param name="upid" value="31383" />
+            <param name="downid" value="31613" />
+            <param name="upresetid" value="31639" />
+            <param name="downresetid" value="31641" />
         </include>
 		<include content="SkinSettings_HubRow">
             <param name="id" value="31613" />
             <param name="label" value="$LOCALIZE[31613]" />
             <param name="menu" value="adulthub" />
             <param name="resetid" value="31641" />
+            <param name="upid" value="31250" />
+            <param name="downid" value="31629" />
+            <param name="upresetid" value="31640" />
+            <param name="downresetid" value="31642" />
         </include>
 		<include content="SkinSettings_HubRow">
             <param name="id" value="31629" />
             <param name="label" value="$LOCALIZE[31629]" />
             <param name="menu" value="customhub2" />
             <param name="resetid" value="31642" />
+            <param name="upid" value="31613" />
+            <param name="downid" value="31631" />
+            <param name="upresetid" value="31641" />
+            <param name="downresetid" value="31643" />
         </include>
 		<include content="SkinSettings_HubRow">
             <param name="id" value="31631" />
             <param name="label" value="$LOCALIZE[31631]" />
             <param name="menu" value="programshub" />
             <param name="resetid" value="31643" />
+            <param name="upid" value="31629" />
+            <param name="downid" value="31415" />
+            <param name="upresetid" value="31642" />
+            <param name="downresetid" value="31415" />
         </include>
         <control type="label" id="31170">
             <include>SkinSettings_Header</include>
