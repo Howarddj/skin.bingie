@@ -388,6 +388,440 @@
         </control>
     </include>
 
+    <!-- Categories hub row: customize opens window 1106, reset uses the existing restore routine -->
+    <include name="SkinSettings_HubRowCategories">
+        <control type="group" id="9$PARAM[id]">
+            <width>1210</width>
+            <height>50</height>
+            <control type="radiobutton" id="$PARAM[id]">
+                <posx>0</posx>
+                <posy>0</posy>
+                <width>905</width>
+                <height>50</height>
+                <align>left</align>
+                <aligny>center</aligny>
+                <font>Reg28</font>
+                <textoffsetx>38</textoffsetx>
+                <textwidth>740</textwidth>
+                <textureradioonfocus colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">common/settings1.png</textureradioonfocus>
+                <textureradioonnofocus colordiffuse="$INFO[Skin.String(ButtonTextColor)]">common/settings1.png</textureradioonnofocus>
+                <textureradioofffocus colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">common/settings1.png</textureradioofffocus>
+                <textureradiooffnofocus colordiffuse="$INFO[Skin.String(ButtonTextColor)]">common/settings1.png</textureradiooffnofocus>
+                <radiowidth>125</radiowidth>
+                <radioheight>40</radioheight>
+                <radioposx>780</radioposx>
+                <radioposy>5</radioposy>
+                <label>$PARAM[label]</label>
+                <onclick>ActivateWindow(1106)</onclick>
+                <onup>$PARAM[upid]</onup>
+                <ondown>$PARAM[downid]</ondown>
+                <onright>$PARAM[resetid]</onright>
+                <selected>Control.HasFocus($PARAM[id])</selected>
+            </control>
+            <control type="radiobutton" id="$PARAM[resetid]">
+                <posx>915</posx>
+                <posy>0</posy>
+                <width>285</width>
+                <height>50</height>
+                <align>left</align>
+                <aligny>center</aligny>
+                <font>Reg28</font>
+                <textoffsetx>56</textoffsetx>
+                <textwidth>215</textwidth>
+                <textureradioonfocus colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">special://skin/extras/media/reset.png</textureradioonfocus>
+                <textureradioonnofocus colordiffuse="$INFO[Skin.String(ButtonTextColor)]">special://skin/extras/media/reset.png</textureradioonnofocus>
+                <textureradioofffocus colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">special://skin/extras/media/reset.png</textureradioofffocus>
+                <textureradiooffnofocus colordiffuse="$INFO[Skin.String(ButtonTextColor)]">special://skin/extras/media/reset.png</textureradiooffnofocus>
+                <radiowidth>30</radiowidth>
+                <radioheight>30</radioheight>
+                <radioposx>16</radioposx>
+                <radioposy>10</radioposy>
+                <label>$LOCALIZE[31634]</label>
+                <onclick>RunScript(script.bingie.toolbox,action=dialogyesno,header=$LOCALIZE[31415]?,message=$LOCALIZE[31354],yesaction=
+							  Skin.Reset(ActionAdvantureMovies.path)|
+							  Skin.Reset(DramaMovies.path)|
+							  Skin.Reset(ComedyMovies.path)|
+							  Skin.Reset(FamilyMovies.path)|
+							  Skin.Reset(HorrorMovies.path)|
+							  Skin.Reset(DocumentaryMovies.path)|
+							  Skin.Reset(AnimeMovies.path)|
+							  Skin.Reset(CrimeMovies.path)|
+							  Skin.Reset(FantasyMovies.path)|
+							  Skin.Reset(HistoryWarMovies.path)|
+							  Skin.Reset(AnimationMovies.path)|
+							  Skin.Reset(MusicMovies.path)|
+							  Skin.Reset(RomanceMovies.path)|
+							  Skin.Reset(SciFiMovies.path)|
+							  Skin.Reset(MysteryMovies.path)|
+							  Skin.Reset(ThrillerMovies.path)|
+							  Skin.Reset(WesternMovies.path)|
+							  Skin.Reset(ActionAdvantureTVShows.path)|
+							  Skin.Reset(DramaTVShows.path)|
+							  Skin.Reset(ComedyTVShows.path)|
+							  Skin.Reset(FamilyTVShows.path)|
+							  Skin.Reset(DocumentaryTVShows.path)|
+							  Skin.Reset(CrimeTVShows.path)|
+							  Skin.Reset(SciFiFantasyTVShows.path)|
+							  Skin.Reset(WarPoliticsTVShows.path)|
+							  Skin.Reset(AnimationTVShows.path)|
+							  Skin.Reset(MysteryTVShows.path)|
+							  Skin.Reset(WesternTVShows.path)|
+							  
+							  Skin.Reset(ActionAdvantureMovies.label)|
+							  Skin.Reset(DramaMovies.label)|
+							  Skin.Reset(ComedyMovies.label)|
+							  Skin.Reset(FamilyMovies.label)|
+							  Skin.Reset(HorrorMovies.label)|
+							  Skin.Reset(DocumentaryMovies.label)|
+							  Skin.Reset(AnimeMovies.label)|
+							  Skin.Reset(CrimeMovies.label)|
+							  Skin.Reset(FantasyMovies.label)|
+							  Skin.Reset(HistoryWarMovies.label)|
+							  Skin.Reset(AnimationMovies.label)|
+							  Skin.Reset(MusicMovies.label)|
+							  Skin.Reset(RomanceMovies.label)|
+							  Skin.Reset(SciFiMovies.label)|
+							  Skin.Reset(MysteryMovies.label)|
+							  Skin.Reset(ThrillerMovies.label)|
+							  Skin.Reset(WesternMovies.label)|
+							  Skin.Reset(ActionAdvantureTVShows.label)|
+							  Skin.Reset(DramaTVShows.label)|
+							  Skin.Reset(ComedyTVShows.label)|
+							  Skin.Reset(FamilyTVShows.label)|
+							  Skin.Reset(DocumentaryTVShows.label)|
+							  Skin.Reset(CrimeTVShows.label)|
+							  Skin.Reset(SciFiFantasyTVShows.label)|
+							  Skin.Reset(WarPoliticsTVShows.label)|
+							  Skin.Reset(AnimationTVShows.label)|
+							  Skin.Reset(MysteryTVShows.label)|
+							  Skin.Reset(WesternTVShows.label)|
+							  
+							  Skin.Reset(categories_list_action)|
+							  Skin.Reset(categories_list_dramas)|
+							  Skin.Reset(categories_list_comedies)|
+							  Skin.Reset(categories_list_family)|
+							  Skin.Reset(categories_list_horror)|
+							  Skin.Reset(categories_list_documentaries)|
+							  Skin.Reset(categories_list_anime)|
+							  Skin.Reset(categories_list_crime)|
+							  Skin.Reset(categories_list_fantasy)|
+							  Skin.Reset(categories_list_history)|
+							  Skin.Reset(categories_list_animations)|
+							  Skin.Reset(categories_list_musicals)|
+							  Skin.Reset(categories_list_romance)|
+							  Skin.Reset(categories_list_scifi)|
+							  Skin.Reset(categories_list_mysteries)|
+							  Skin.Reset(categories_list_thriller)|
+							  Skin.Reset(categories_list_westerns)|
+							  Skin.Reset(categories_list_tvaction)|
+							  Skin.Reset(categories_list_tvdramas)|
+							  Skin.Reset(categories_list_tvcomedies)|
+							  Skin.Reset(categories_list_tvfamily)|
+							  Skin.Reset(categories_list_tvdocumentaries)|
+							  Skin.Reset(categories_list_tvcrime)|
+							  Skin.Reset(categories_list_tvfantasy)|
+							  Skin.Reset(categories_list_tvwar)|
+							  Skin.Reset(categories_list_tvanimations)|
+							  Skin.Reset(categories_list_tvmysteries)|
+							  Skin.Reset(categories_list_tvwesterns)|
+							  
+							  Skin.SetString(1_Widgets_DisplayTags,disable)|
+							  Skin.SetString(2_Widgets_DisplayTags,disable)|
+							  Skin.SetString(3_Widgets_DisplayTags,disable)|
+							  Skin.SetString(4_Widgets_DisplayTags,disable)|
+							  Skin.SetString(5_Widgets_DisplayTags,disable)|
+							  Skin.SetString(6_Widgets_DisplayTags,disable)|
+							  Skin.SetString(7_Widgets_DisplayTags,disable)|
+							  Skin.SetString(8_Widgets_DisplayTags,disable)|
+							  Skin.SetString(9_Widgets_DisplayTags,disable)|
+							  Skin.SetString(10_Widgets_DisplayTags,disable)|
+							  Skin.SetString(11_Widgets_DisplayTags,disable)|
+							  Skin.SetString(12_Widgets_DisplayTags,disable)|
+							  Skin.SetString(13_Widgets_DisplayTags,disable)|
+							  Skin.SetString(14_Widgets_DisplayTags,disable)|
+							  Skin.SetString(15_Widgets_DisplayTags,disable)|
+							  Skin.SetString(16_Widgets_DisplayTags,disable)|
+							  Skin.SetString(17_Widgets_DisplayTags,disable)|
+							  Skin.SetString(18_Widgets_DisplayTags,disable)|
+							  Skin.SetString(19_Widgets_DisplayTags,disable)|
+							  Skin.SetString(20_Widgets_DisplayTags,disable)|
+							  Skin.SetString(21_Widgets_DisplayTags,disable)|
+							  Skin.SetString(22_Widgets_DisplayTags,disable)|
+							  Skin.SetString(23_Widgets_DisplayTags,disable)|
+							  Skin.SetString(24_Widgets_DisplayTags,disable)|
+							  Skin.SetString(25_Widgets_DisplayTags,disable)|
+							  Skin.SetString(26_Widgets_DisplayTags,disable)|
+							  Skin.SetString(27_Widgets_DisplayTags,disable)|
+							  Skin.SetString(28_Widgets_DisplayTags,disable)|
+							  
+							  Skin.SetString(1_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(2_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(3_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(4_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(5_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(6_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(7_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(8_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(9_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(10_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(11_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(12_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(13_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(14_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(15_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(16_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(17_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(18_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(19_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(20_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(21_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(22_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(23_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(24_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(25_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(26_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(27_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  Skin.SetString(28_Widgets_DisplayTags.label,$LOCALIZE[1223])|
+							  
+							  Skin.SetString(1_widgetstyle,default)|
+							  Skin.SetString(2_widgetstyle,default)|
+							  Skin.SetString(3_widgetstyle,default)|
+							  Skin.SetString(4_widgetstyle,default)|
+							  Skin.SetString(5_widgetstyle,default)|
+							  Skin.SetString(6_widgetstyle,default)|
+							  Skin.SetString(7_widgetstyle,default)|
+							  Skin.SetString(8_widgetstyle,default)|
+							  Skin.SetString(9_widgetstyle,default)|
+							  Skin.SetString(10_widgetstyle,default)|
+							  Skin.SetString(11_widgetstyle,default)|
+							  Skin.SetString(12_widgetstyle,default)|
+							  Skin.SetString(13_widgetstyle,default)|
+							  Skin.SetString(14_widgetstyle,default)|
+							  Skin.SetString(15_widgetstyle,default)|
+							  Skin.SetString(16_widgetstyle,default)|
+							  Skin.SetString(17_widgetstyle,default)|
+							  Skin.SetString(18_widgetstyle,default)|
+							  Skin.SetString(19_widgetstyle,default)|
+							  Skin.SetString(20_widgetstyle,default)|
+							  Skin.SetString(21_widgetstyle,default)|
+							  Skin.SetString(22_widgetstyle,default)|
+							  Skin.SetString(23_widgetstyle,default)|
+							  Skin.SetString(24_widgetstyle,default)|
+							  Skin.SetString(25_widgetstyle,default)|
+							  Skin.SetString(26_widgetstyle,default)|
+							  Skin.SetString(27_widgetstyle,default)|
+							  Skin.SetString(28_widgetstyle,default)|
+							  
+							  Skin.SetString(1_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(2_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(3_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(4_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(5_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(6_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(7_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(8_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(9_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(10_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(11_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(12_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(13_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(14_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(15_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(16_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(17_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(18_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(19_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(20_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(21_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(22_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(23_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(24_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(25_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(26_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(27_widgetstyle.label,$LOCALIZE[571])|
+							  Skin.SetString(28_widgetstyle.label,$LOCALIZE[571])|
+							  
+							  Skin.SetString(1_widgettarget,videos)|
+							  Skin.SetString(2_widgettarget,videos)|
+							  Skin.SetString(3_widgettarget,videos)|
+							  Skin.SetString(4_widgettarget,videos)|
+							  Skin.SetString(5_widgettarget,videos)|
+							  Skin.SetString(6_widgettarget,videos)|
+							  Skin.SetString(7_widgettarget,videos)|
+							  Skin.SetString(8_widgettarget,videos)|
+							  Skin.SetString(9_widgettarget,videos)|
+							  Skin.SetString(10_widgettarget,videos)|
+							  Skin.SetString(11_widgettarget,videos)|
+							  Skin.SetString(12_widgettarget,videos)|
+							  Skin.SetString(13_widgettarget,videos)|
+							  Skin.SetString(14_widgettarget,videos)|
+							  Skin.SetString(15_widgettarget,videos)|
+							  Skin.SetString(16_widgettarget,videos)|
+							  Skin.SetString(17_widgettarget,videos)|
+							  Skin.SetString(18_widgettarget,videos)|
+							  Skin.SetString(19_widgettarget,videos)|
+							  Skin.SetString(20_widgettarget,videos)|
+							  Skin.SetString(21_widgettarget,videos)|
+							  Skin.SetString(22_widgettarget,videos)|
+							  Skin.SetString(23_widgettarget,videos)|
+							  Skin.SetString(24_widgettarget,videos)|
+							  Skin.SetString(25_widgettarget,videos)|
+							  Skin.SetString(26_widgettarget,videos)|
+							  Skin.SetString(27_widgettarget,videos)|
+							  Skin.SetString(28_widgettarget,videos)|
+							  
+							  Skin.SetString(1_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(2_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(3_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(4_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(5_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(6_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(7_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(8_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(9_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(10_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(11_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(12_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(13_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(14_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(15_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(16_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(17_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(18_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(19_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(20_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(21_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(22_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(23_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(24_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(25_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(26_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(27_widgettarget.label,$LOCALIZE[3])|
+							  Skin.SetString(28_widgettarget.label,$LOCALIZE[3])|
+							  
+							  Skin.SetString(1_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(2_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(3_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(4_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(5_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(6_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(7_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(8_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(9_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(10_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(11_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(12_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(13_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(14_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(15_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(16_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(17_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(18_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(19_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(20_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(21_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(22_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(23_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(24_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(25_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(26_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(27_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(28_widgetlimit,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  
+							  Skin.SetString(1_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(2_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(3_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(4_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(5_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(6_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(7_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(8_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(9_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(10_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(11_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(12_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(13_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(14_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(15_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(16_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(17_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(18_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(19_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(20_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(21_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(22_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(23_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(24_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(25_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(26_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(27_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  Skin.SetString(28_widgetlimit.label,$INFO[Skin.String(WidgetsGlobalLimit)])|
+							  
+							  Skin.Reset(1_widgetsortby)|
+							  Skin.Reset(2_widgetsortby)|
+							  Skin.Reset(3_widgetsortby)|
+							  Skin.Reset(4_widgetsortby)|
+							  Skin.Reset(5_widgetsortby)|
+							  Skin.Reset(6_widgetsortby)|
+							  Skin.Reset(7_widgetsortby)|
+							  Skin.Reset(8_widgetsortby)|
+							  Skin.Reset(9_widgetsortby)|
+							  Skin.Reset(10_widgetsortby)|
+							  Skin.Reset(11_widgetsortby)|
+							  Skin.Reset(12_widgetsortby)|
+							  Skin.Reset(13_widgetsortby)|
+							  Skin.Reset(14_widgetsortby)|
+							  Skin.Reset(15_widgetsortby)|
+							  Skin.Reset(16_widgetsortby)|
+							  Skin.Reset(17_widgetsortby)|
+							  Skin.Reset(18_widgetsortby)|
+							  Skin.Reset(19_widgetsortby)|
+							  Skin.Reset(20_widgetsortby)|
+							  Skin.Reset(21_widgetsortby)|
+							  Skin.Reset(22_widgetsortby)|
+							  Skin.Reset(23_widgetsortby)|
+							  Skin.Reset(24_widgetsortby)|
+							  Skin.Reset(25_widgetsortby)|
+							  Skin.Reset(26_widgetsortby)|
+							  Skin.Reset(27_widgetsortby)|
+							  Skin.Reset(28_widgetsortby)|						  
+							  
+							  Skin.Reset(1_widgetsortorder)|
+							  Skin.Reset(2_widgetsortorder)|
+							  Skin.Reset(3_widgetsortorder)|
+							  Skin.Reset(4_widgetsortorder)|
+							  Skin.Reset(5_widgetsortorder)|
+							  Skin.Reset(6_widgetsortorder)|
+							  Skin.Reset(7_widgetsortorder)|
+							  Skin.Reset(8_widgetsortorder)|
+							  Skin.Reset(9_widgetsortorder)|
+							  Skin.Reset(10_widgetsortorder)|
+							  Skin.Reset(11_widgetsortorder)|
+							  Skin.Reset(12_widgetsortorder)|
+							  Skin.Reset(13_widgetsortorder)|
+							  Skin.Reset(14_widgetsortorder)|
+							  Skin.Reset(15_widgetsortorder)|
+							  Skin.Reset(16_widgetsortorder)|
+							  Skin.Reset(17_widgetsortorder)|
+							  Skin.Reset(18_widgetsortorder)|
+							  Skin.Reset(19_widgetsortorder)|
+							  Skin.Reset(20_widgetsortorder)|
+							  Skin.Reset(21_widgetsortorder)|
+							  Skin.Reset(22_widgetsortorder)|
+							  Skin.Reset(23_widgetsortorder)|
+							  Skin.Reset(24_widgetsortorder)|
+							  Skin.Reset(25_widgetsortorder)|
+							  Skin.Reset(26_widgetsortorder)|
+							  Skin.Reset(27_widgetsortorder)|
+							  Skin.Reset(28_widgetsortorder),noaction=noop)</onclick>
+                <onup>$PARAM[upresetid]</onup>
+                <ondown>$PARAM[downresetid]</ondown>
+                <onleft>$PARAM[id]</onleft>
+                <selected>Control.HasFocus($PARAM[resetid])</selected>
+            </control>
+        </control>
+    </include>
+
     <!-- Default Skin Settings Action Button -->
     <include name="SkinSettings_ActionButton">
         <control type="radiobutton" id="$PARAM[id]">
@@ -2010,13 +2444,17 @@
             <param name="upid" value="31472" />
             <param name="downid" value="31491" />
             <param name="upresetid" value="31636" />
-            <param name="downresetid" value="31491" />
+            <param name="downresetid" value="31644" />
         </include>
-		<include content="SkinSettings_ActionButton">
+		<include content="SkinSettings_HubRowCategories">
             <param name="id" value="31491" />
-            <param name="label" value="31491" />
-            <param name="action" value="ActivateWindow(1106)" />
-            <param name="visible" value="true" />
+            <param name="label" value="$LOCALIZE[31491]" />
+            <param name="menu" value="categories" />
+            <param name="resetid" value="31644" />
+            <param name="upid" value="31506" />
+            <param name="downid" value="31166" />
+            <param name="upresetid" value="31637" />
+            <param name="downresetid" value="31638" />
         </include>
 		<include content="SkinSettings_HubRow">
             <param name="id" value="31166" />
@@ -2025,7 +2463,7 @@
             <param name="resetid" value="31638" />
             <param name="upid" value="31491" />
             <param name="downid" value="31383" />
-            <param name="upresetid" value="31491" />
+            <param name="upresetid" value="31644" />
             <param name="downresetid" value="31639" />
         </include>
 		<include content="SkinSettings_HubRow">
@@ -2044,18 +2482,8 @@
             <param name="menu" value="customhub" />
             <param name="resetid" value="31640" />
             <param name="upid" value="31383" />
-            <param name="downid" value="31613" />
-            <param name="upresetid" value="31639" />
-            <param name="downresetid" value="31641" />
-        </include>
-		<include content="SkinSettings_HubRow">
-            <param name="id" value="31613" />
-            <param name="label" value="$LOCALIZE[31613]" />
-            <param name="menu" value="adulthub" />
-            <param name="resetid" value="31641" />
-            <param name="upid" value="31250" />
             <param name="downid" value="31629" />
-            <param name="upresetid" value="31640" />
+            <param name="upresetid" value="31639" />
             <param name="downresetid" value="31642" />
         </include>
 		<include content="SkinSettings_HubRow">
@@ -2063,9 +2491,9 @@
             <param name="label" value="$LOCALIZE[31629]" />
             <param name="menu" value="customhub2" />
             <param name="resetid" value="31642" />
-            <param name="upid" value="31613" />
+            <param name="upid" value="31250" />
             <param name="downid" value="31631" />
-            <param name="upresetid" value="31641" />
+            <param name="upresetid" value="31640" />
             <param name="downresetid" value="31643" />
         </include>
 		<include content="SkinSettings_HubRow">
@@ -2074,8 +2502,18 @@
             <param name="menu" value="programshub" />
             <param name="resetid" value="31643" />
             <param name="upid" value="31629" />
-            <param name="downid" value="31415" />
+            <param name="downid" value="31613" />
             <param name="upresetid" value="31642" />
+            <param name="downresetid" value="31641" />
+        </include>
+		<include content="SkinSettings_HubRow">
+            <param name="id" value="31613" />
+            <param name="label" value="$LOCALIZE[31613]" />
+            <param name="menu" value="adulthub" />
+            <param name="resetid" value="31641" />
+            <param name="upid" value="31631" />
+            <param name="downid" value="31415" />
+            <param name="upresetid" value="31643" />
             <param name="downresetid" value="31415" />
         </include>
         <control type="label" id="31170">
