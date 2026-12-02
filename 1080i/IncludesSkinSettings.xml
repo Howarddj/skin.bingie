@@ -813,6 +813,12 @@
             <onclick>Skin.ToggleSetting(HideAnimeHub)</onclick>
             <selected>!Skin.HasSetting(HideAnimeHub)</selected>
         </control>
+        <control type="radiobutton" id="31633">
+            <include>SkinSettings_Button</include>
+            <label>$LOCALIZE[31633]</label>
+            <onclick>Skin.ToggleSetting(HideProgramsHub)</onclick>
+            <selected>!Skin.HasSetting(HideProgramsHub)</selected>
+        </control>
         <control type="radiobutton" id="31616">
             <include>SkinSettings_Button</include>
             <label>$LOCALIZE[31616]</label>

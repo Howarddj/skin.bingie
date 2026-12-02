@@ -2577,3 +2577,7 @@ msgstr ""
 msgctxt "#31632"
 msgid "Program add-ons"
 msgstr ""
+
+msgctxt "#31633"
+msgid "Show programs hub in main menu"
+msgstr ""

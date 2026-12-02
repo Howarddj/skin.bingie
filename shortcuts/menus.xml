@@ -49,6 +49,7 @@
         <label>$LOCALIZE[31630]</label>
         <action>ActivateWindow(1125,return)</action>
         <icon>special://skin/extras/icons/addonprogram.png</icon>
+        <visible>!Skin.HasSetting(HideProgramsHub)</visible>
     </item>
     <item name="categories">
         <label>$LOCALIZE[31025]</label>
