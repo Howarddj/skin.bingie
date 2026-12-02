@@ -386,6 +386,14 @@
                 <onup>$PARAM[upresetid]</onup>
                 <ondown>$PARAM[downresetid]</ondown>
                 <onleft>$PARAM[id]</onleft>
+                <animation type="Focus" condition="!Window.IsActive(Custom_1105_SkinSettings.xml)">
+                    <effect type="zoom" start="25,100" end="100,100" center="1790,0" time="180" tween="cubic" easing="out" />
+                    <effect type="fade" start="0" end="100" time="120" />
+                </animation>
+                <animation type="Focus" condition="Window.IsActive(Custom_1105_SkinSettings.xml)">
+                    <effect type="zoom" start="25,100" end="100,100" center="1877,0" time="180" tween="cubic" easing="out" />
+                    <effect type="fade" start="0" end="100" time="120" />
+                </animation>
                 <selected>Control.HasFocus($PARAM[resetid])</selected>
             </control>
         </control>
@@ -823,6 +831,14 @@
                 <onup>$PARAM[upresetid]</onup>
                 <ondown>$PARAM[downresetid]</ondown>
                 <onleft>$PARAM[id]</onleft>
+                <animation type="Focus" condition="!Window.IsActive(Custom_1105_SkinSettings.xml)">
+                    <effect type="zoom" start="25,100" end="100,100" center="1790,0" time="180" tween="cubic" easing="out" />
+                    <effect type="fade" start="0" end="100" time="120" />
+                </animation>
+                <animation type="Focus" condition="Window.IsActive(Custom_1105_SkinSettings.xml)">
+                    <effect type="zoom" start="25,100" end="100,100" center="1877,0" time="180" tween="cubic" easing="out" />
+                    <effect type="fade" start="0" end="100" time="120" />
+                </animation>
                 <selected>Control.HasFocus($PARAM[resetid])</selected>
             </control>
         </control>
