@@ -1921,9 +1921,21 @@
             <param name="visible" value="true" />
         </include>
 		<include content="SkinSettings_ActionButton">
+            <param name="id" value="31634" />
+            <param name="label" value="31634" />
+            <param name="action" value="RunScript(script.skinshortcuts,type=reset&amp;menu=moviehub&amp;submenus=true)" />
+            <param name="visible" value="true" />
+        </include>
+		<include content="SkinSettings_ActionButton">
             <param name="id" value="31058" />
             <param name="label" value="31058" />
             <param name="action" value="RunScript(script.skinshortcuts,type=manage&amp;menu=tvshowhub)" />
+            <param name="visible" value="true" />
+        </include>
+		<include content="SkinSettings_ActionButton">
+            <param name="id" value="31635" />
+            <param name="label" value="31635" />
+            <param name="action" value="RunScript(script.skinshortcuts,type=reset&amp;menu=tvshowhub&amp;submenus=true)" />
             <param name="visible" value="true" />
         </include>
 		<include content="SkinSettings_ActionButton">
@@ -1933,9 +1945,21 @@
             <param name="visible" value="true" />
         </include>
 		<include content="SkinSettings_ActionButton">
+            <param name="id" value="31636" />
+            <param name="label" value="31636" />
+            <param name="action" value="RunScript(script.skinshortcuts,type=reset&amp;menu=animehub&amp;submenus=true)" />
+            <param name="visible" value="true" />
+        </include>
+		<include content="SkinSettings_ActionButton">
             <param name="id" value="31506" />
             <param name="label" value="31506" />
             <param name="action" value="RunScript(script.skinshortcuts,type=manage&amp;menu=newhub)" />
+            <param name="visible" value="true" />
+        </include>
+		<include content="SkinSettings_ActionButton">
+            <param name="id" value="31637" />
+            <param name="label" value="31637" />
+            <param name="action" value="RunScript(script.skinshortcuts,type=reset&amp;menu=newhub&amp;submenus=true)" />
             <param name="visible" value="true" />
         </include>
 		<include content="SkinSettings_ActionButton">
@@ -1951,9 +1975,21 @@
             <param name="visible" value="true" />
         </include>
 		<include content="SkinSettings_ActionButton">
+            <param name="id" value="31638" />
+            <param name="label" value="31638" />
+            <param name="action" value="RunScript(script.skinshortcuts,type=reset&amp;menu=mylisthub&amp;submenus=true)" />
+            <param name="visible" value="true" />
+        </include>
+		<include content="SkinSettings_ActionButton">
             <param name="id" value="31383" />
             <param name="label" value="31383" />
             <param name="action" value="RunScript(script.skinshortcuts,type=manage&amp;menu=somethinghub)" />
+            <param name="visible" value="true" />
+        </include>
+		<include content="SkinSettings_ActionButton">
+            <param name="id" value="31639" />
+            <param name="label" value="31639" />
+            <param name="action" value="RunScript(script.skinshortcuts,type=reset&amp;menu=somethinghub&amp;submenus=true)" />
             <param name="visible" value="true" />
         </include>
 		<include content="SkinSettings_ActionButton">
@@ -1963,9 +1999,21 @@
             <param name="visible" value="true" />
         </include>
 		<include content="SkinSettings_ActionButton">
+            <param name="id" value="31640" />
+            <param name="label" value="31640" />
+            <param name="action" value="RunScript(script.skinshortcuts,type=reset&amp;menu=customhub&amp;submenus=true)" />
+            <param name="visible" value="true" />
+        </include>
+		<include content="SkinSettings_ActionButton">
             <param name="id" value="31613" />
             <param name="label" value="31613" />
             <param name="action" value="RunScript(script.skinshortcuts,type=manage&amp;menu=adulthub)" />
+            <param name="visible" value="true" />
+        </include>
+		<include content="SkinSettings_ActionButton">
+            <param name="id" value="31641" />
+            <param name="label" value="31641" />
+            <param name="action" value="RunScript(script.skinshortcuts,type=reset&amp;menu=adulthub&amp;submenus=true)" />
             <param name="visible" value="true" />
         </include>
 		<include content="SkinSettings_ActionButton">
@@ -1975,9 +2023,21 @@
             <param name="visible" value="true" />
         </include>
 		<include content="SkinSettings_ActionButton">
+            <param name="id" value="31642" />
+            <param name="label" value="31642" />
+            <param name="action" value="RunScript(script.skinshortcuts,type=reset&amp;menu=customhub2&amp;submenus=true)" />
+            <param name="visible" value="true" />
+        </include>
+		<include content="SkinSettings_ActionButton">
             <param name="id" value="31631" />
             <param name="label" value="31631" />
             <param name="action" value="RunScript(script.skinshortcuts,type=manage&amp;menu=programshub)" />
+            <param name="visible" value="true" />
+        </include>
+		<include content="SkinSettings_ActionButton">
+            <param name="id" value="31643" />
+            <param name="label" value="31643" />
+            <param name="action" value="RunScript(script.skinshortcuts,type=reset&amp;menu=programshub&amp;submenus=true)" />
             <param name="visible" value="true" />
         </include>
         <control type="label" id="31170">

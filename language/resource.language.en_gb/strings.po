@@ -2581,3 +2581,43 @@ msgstr ""
 msgctxt "#31633"
 msgid "Show programs hub in main menu"
 msgstr ""
+
+msgctxt "#31634"
+msgid "Reset movies hub to default"
+msgstr ""
+
+msgctxt "#31635"
+msgid "Reset shows hub to default"
+msgstr ""
+
+msgctxt "#31636"
+msgid "Reset anime hub to default"
+msgstr ""
+
+msgctxt "#31637"
+msgid "Reset new hub to default"
+msgstr ""
+
+msgctxt "#31638"
+msgid "Reset my list hub to default"
+msgstr ""
+
+msgctxt "#31639"
+msgid "Reset something hub to default"
+msgstr ""
+
+msgctxt "#31640"
+msgid "Reset custom hub to default"
+msgstr ""
+
+msgctxt "#31641"
+msgid "Reset adult hub to default"
+msgstr ""
+
+msgctxt "#31642"
+msgid "Reset custom hub 2 to default"
+msgstr ""
+
+msgctxt "#31643"
+msgid "Reset programs hub to default"
+msgstr ""
