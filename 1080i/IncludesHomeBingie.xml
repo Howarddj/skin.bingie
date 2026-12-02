@@ -815,7 +815,8 @@
 				<height>165</height>
 				<align>right</align>
 				<aspectratio align="right">keep</aspectratio>
-				<texture>home/bingie_logo.png</texture>
+				<texture>special://skin/extras/media/bingie_wordmark.png</texture>
+				<colordiffuse>$INFO[Skin.String(BingieLogoColor)]</colordiffuse>
 			</control>
 
 			<control type="grouplist">

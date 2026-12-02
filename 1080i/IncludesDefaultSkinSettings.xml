@@ -125,6 +125,8 @@
         <onload condition="!Skin.String(ViewDetailsBorderFocusColor.name)">Skin.SetString(ViewDetailsBorderFocusColor.name,$LOCALIZE[742])</onload>
 		<onload condition="!Skin.String(ViewDetailsBorderUnfocusColor)">Skin.SetString(ViewDetailsBorderUnfocusColor,ff414141)</onload>
         <onload condition="!Skin.String(ViewDetailsBorderUnfocusColor.name)">Skin.SetString(ViewDetailsBorderUnfocusColor.name,$LOCALIZE[31279])</onload>
+        <onload condition="!Skin.String(BingieLogoColor)">Skin.SetString(BingieLogoColor,ffE50914)</onload>
+        <onload condition="!Skin.String(BingieLogoColor.name)">Skin.SetString(BingieLogoColor.name,Bingie red)</onload>
         <onload condition="!Skin.String(ButtonFocusColor)">Skin.SetString(ButtonFocusColor,ffb4b4b4)</onload>
         <onload condition="!Skin.String(ButtonFocusColor.name)">Skin.SetString(ButtonFocusColor.name,$LOCALIZE[766])</onload>
         <onload condition="!Skin.String(GeneralPanelsColor)">Skin.SetString(GeneralPanelsColor,cc0a0a0a)</onload>

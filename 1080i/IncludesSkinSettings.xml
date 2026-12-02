@@ -1651,6 +1651,12 @@
             <param name="label" value="$LOCALIZE[31093]" />
             <param name="skinsetting" value="BingieHomeProgressBarTextColor" />
         </include>
+        <!--Bingie Logo Color-->
+        <include content="SkinSettings_ColorButton">
+            <param name="id" value="31645" />
+            <param name="label" value="$LOCALIZE[31645]" />
+            <param name="skinsetting" value="BingieLogoColor" />
+        </include>
     </include>
 	
 	<!-- Custom Colors Header Settings -->

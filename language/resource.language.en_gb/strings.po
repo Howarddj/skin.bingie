@@ -2585,3 +2585,7 @@ msgstr ""
 msgctxt "#31634"
 msgid "Reset to Default"
 msgstr ""
+
+msgctxt "#31645"
+msgid "Bingie logo color"
+msgstr ""
