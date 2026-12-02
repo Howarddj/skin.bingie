@@ -809,7 +809,7 @@
 			<control type="image">
 				<visible>!Skin.HasSetting(DisableBingieLogo) + !Window.IsActive(1110) + !Window.IsActive(1111) + !Window.IsActive(1114) + !Window.IsActive(1120)</visible>
 				<description>Bingie logo</description>
-				<right>314</right>
+				<right>32</right>
 				<bottom>5</bottom>
 				<width>282</width>
 				<height>165</height>
@@ -831,7 +831,7 @@
 			<control type="image">
 				<width>9</width>
 				<height>40</height>
-				<texture background="true" colordiffuse="ffE50914">bingie/line.png</texture>
+				<texture background="true" colordiffuse="$VAR[BingieLogoColorVar]">bingie/line.png</texture>
 			</control>
 			<control type="label">
 				<width>auto</width>
