@@ -674,4 +674,8 @@
 	    <value condition="!String.IsEmpty(Container(17195).ListItem.Property(imdb_id))">$INFO[Container(17195).ListItem.Property(imdb_id)]</value>
     </variable>
 	
+    <variable name="BingieLogoColorVar">
+        <value condition="!String.IsEmpty(Skin.String(BingieLogoColor))">$INFO[Skin.String(BingieLogoColor)]</value>
+        <value>ffE50914</value>
+    </variable>
 </includes>

@@ -816,7 +816,7 @@
 				<align>right</align>
 				<aspectratio align="right">keep</aspectratio>
 				<texture>special://skin/extras/media/bingie_wordmark.png</texture>
-				<colordiffuse>$INFO[Skin.String(BingieLogoColor)]</colordiffuse>
+				<colordiffuse>$VAR[BingieLogoColorVar]</colordiffuse>
 			</control>
 
 			<control type="grouplist">

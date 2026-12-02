@@ -2,6 +2,8 @@
 <!-- BINGIE -->
 <window>
     <defaultcontrol always="true">9000</defaultcontrol>
+    <onload condition="String.IsEmpty(Skin.String(BingieLogoColor))">Skin.SetString(BingieLogoColor,ffE50914)</onload>
+    <onload condition="String.IsEmpty(Skin.String(BingieLogoColor.name))">Skin.SetString(BingieLogoColor.name,Bingie red)</onload>
     <include>DefaultSkinSettings</include>
     <!--set trailer alarm off-->
     <onload condition="System.HasAlarm(preview_delay)">CancelAlarm(preview_delay,silent)</onload>
@@ -62,7 +64,7 @@
                     <height>240</height>
                     <aspectratio align="center" aligny="center">keep</aspectratio>
                     <texture>special://skin/extras/media/bingie_mark.png</texture>
-                    <colordiffuse>$INFO[Skin.String(BingieLogoColor)]</colordiffuse>
+                    <colordiffuse>$VAR[BingieLogoColorVar]</colordiffuse>
                 </control>
             </control>
             

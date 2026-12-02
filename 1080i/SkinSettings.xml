@@ -2,6 +2,8 @@
 <!-- BINGIE -->
 <window>
     <defaultcontrol always="true">100</defaultcontrol>
+    <onload condition="String.IsEmpty(Skin.String(BingieLogoColor))">Skin.SetString(BingieLogoColor,ffE50914)</onload>
+    <onload condition="String.IsEmpty(Skin.String(BingieLogoColor.name))">Skin.SetString(BingieLogoColor.name,Bingie red)</onload>
     <include>DefaultSkinSettings</include>
 	<onunload>RunScript(script.skinshortcuts,type=buildxml)</onunload>
 	<onunload condition="!Skin.HasSetting(EnableRatings)">Skin.SetBool(TMDbBingieHelper.DisableRatings)</onunload>

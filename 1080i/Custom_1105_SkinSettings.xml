@@ -3,6 +3,8 @@
 <window type="dialog" id="1105">
     <onload>SetFocus($INFO[Window(Home).Property(SkinSettingSection)])</onload>
     <onload>SetFocus(1000)</onload>
+    <onload condition="String.IsEmpty(Skin.String(BingieLogoColor))">Skin.SetString(BingieLogoColor,ffE50914)</onload>
+    <onload condition="String.IsEmpty(Skin.String(BingieLogoColor.name))">Skin.SetString(BingieLogoColor.name,Bingie red)</onload>
     <onunload>ClearProperty(SkinSettingSection,Home)</onunload>
 	<onunload condition="!Skin.HasSetting(EnableRatings)">Skin.SetBool(TMDbBingieHelper.DisableRatings)</onunload>
     <onunload condition="Skin.HasSetting(EnableRatings)">Skin.Reset(TMDbBingieHelper.DisableRatings)</onunload>
