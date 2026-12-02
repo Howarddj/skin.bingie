@@ -338,20 +338,20 @@
             <control type="radiobutton" id="$PARAM[id]">
                 <posx>0</posx>
                 <posy>0</posy>
-                <width>905</width>
+                <width>1140</width>
                 <height>50</height>
                 <align>left</align>
                 <aligny>center</aligny>
                 <font>Reg28</font>
                 <textoffsetx>38</textoffsetx>
-                <textwidth>740</textwidth>
+                <textwidth>975</textwidth>
                 <textureradioonfocus colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">common/settings1.png</textureradioonfocus>
                 <textureradioonnofocus colordiffuse="$INFO[Skin.String(ButtonTextColor)]">common/settings1.png</textureradioonnofocus>
                 <textureradioofffocus colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">common/settings1.png</textureradioofffocus>
                 <textureradiooffnofocus colordiffuse="$INFO[Skin.String(ButtonTextColor)]">common/settings1.png</textureradiooffnofocus>
                 <radiowidth>125</radiowidth>
                 <radioheight>40</radioheight>
-                <radioposx>780</radioposx>
+                <radioposx>1015</radioposx>
                 <radioposy>5</radioposy>
                 <label>$PARAM[label]</label>
                 <onclick>RunScript(script.skinshortcuts,type=manage&amp;menu=$PARAM[menu])</onclick>
@@ -368,15 +368,18 @@
                 <align>left</align>
                 <aligny>center</aligny>
                 <font>Reg28</font>
-                <textoffsetx>56</textoffsetx>
-                <textwidth>215</textwidth>
+                <textoffsetx>20</textoffsetx>
+                <textwidth>205</textwidth>
+                <textcolor>00FFFFFF</textcolor>
+                <focusedcolor>$INFO[Skin.String(ButtonFocusTextColor)]</focusedcolor>
+                <texturenofocus colordiffuse="00FFFFFF">diffuse/panel_trans.png</texturenofocus>
                 <textureradioonfocus colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">special://skin/extras/media/reset.png</textureradioonfocus>
                 <textureradioonnofocus colordiffuse="$INFO[Skin.String(ButtonTextColor)]">special://skin/extras/media/reset.png</textureradioonnofocus>
                 <textureradioofffocus colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">special://skin/extras/media/reset.png</textureradioofffocus>
                 <textureradiooffnofocus colordiffuse="$INFO[Skin.String(ButtonTextColor)]">special://skin/extras/media/reset.png</textureradiooffnofocus>
                 <radiowidth>30</radiowidth>
                 <radioheight>30</radioheight>
-                <radioposx>16</radioposx>
+                <radioposx>239</radioposx>
                 <radioposy>10</radioposy>
                 <label>$LOCALIZE[31634]</label>
                 <onclick>RunScript(script.skinshortcuts,type=reset&amp;menu=$PARAM[menu]&amp;submenus=true)</onclick>
@@ -396,20 +399,20 @@
             <control type="radiobutton" id="$PARAM[id]">
                 <posx>0</posx>
                 <posy>0</posy>
-                <width>905</width>
+                <width>1140</width>
                 <height>50</height>
                 <align>left</align>
                 <aligny>center</aligny>
                 <font>Reg28</font>
                 <textoffsetx>38</textoffsetx>
-                <textwidth>740</textwidth>
+                <textwidth>975</textwidth>
                 <textureradioonfocus colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">common/settings1.png</textureradioonfocus>
                 <textureradioonnofocus colordiffuse="$INFO[Skin.String(ButtonTextColor)]">common/settings1.png</textureradioonnofocus>
                 <textureradioofffocus colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">common/settings1.png</textureradioofffocus>
                 <textureradiooffnofocus colordiffuse="$INFO[Skin.String(ButtonTextColor)]">common/settings1.png</textureradiooffnofocus>
                 <radiowidth>125</radiowidth>
                 <radioheight>40</radioheight>
-                <radioposx>780</radioposx>
+                <radioposx>1015</radioposx>
                 <radioposy>5</radioposy>
                 <label>$PARAM[label]</label>
                 <onclick>ActivateWindow(1106)</onclick>
@@ -426,15 +429,18 @@
                 <align>left</align>
                 <aligny>center</aligny>
                 <font>Reg28</font>
-                <textoffsetx>56</textoffsetx>
-                <textwidth>215</textwidth>
+                <textoffsetx>20</textoffsetx>
+                <textwidth>205</textwidth>
+                <textcolor>00FFFFFF</textcolor>
+                <focusedcolor>$INFO[Skin.String(ButtonFocusTextColor)]</focusedcolor>
+                <texturenofocus colordiffuse="00FFFFFF">diffuse/panel_trans.png</texturenofocus>
                 <textureradioonfocus colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">special://skin/extras/media/reset.png</textureradioonfocus>
                 <textureradioonnofocus colordiffuse="$INFO[Skin.String(ButtonTextColor)]">special://skin/extras/media/reset.png</textureradioonnofocus>
                 <textureradioofffocus colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">special://skin/extras/media/reset.png</textureradioofffocus>
                 <textureradiooffnofocus colordiffuse="$INFO[Skin.String(ButtonTextColor)]">special://skin/extras/media/reset.png</textureradiooffnofocus>
                 <radiowidth>30</radiowidth>
                 <radioheight>30</radioheight>
-                <radioposx>16</radioposx>
+                <radioposx>239</radioposx>
                 <radioposy>10</radioposy>
                 <label>$LOCALIZE[31634]</label>
                 <onclick>RunScript(script.bingie.toolbox,action=dialogyesno,header=$LOCALIZE[31415]?,message=$LOCALIZE[31354],yesaction=
