@@ -330,7 +330,7 @@
         <alttexturenofocus colordiffuse="$INFO[Skin.String(ButtonFocusColor)]" border="20">dialogs/keyboard/key-nf-2-trans.png</alttexturenofocus>
     </include>
 
-    <!-- Hub customize button + Reset to Default button on one line -->
+    <!-- Hub customize button + Reset to Default (icon-only until focused) -->
     <include name="SkinSettings_HubRow">
         <control type="group" id="9$PARAM[id]">
             <width>1210</width>
@@ -338,20 +338,20 @@
             <control type="radiobutton" id="$PARAM[id]">
                 <posx>0</posx>
                 <posy>0</posy>
-                <width>1140</width>
+                <width>1130</width>
                 <height>50</height>
                 <align>left</align>
                 <aligny>center</aligny>
                 <font>Reg28</font>
                 <textoffsetx>38</textoffsetx>
-                <textwidth>975</textwidth>
+                <textwidth>965</textwidth>
                 <textureradioonfocus colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">common/settings1.png</textureradioonfocus>
                 <textureradioonnofocus colordiffuse="$INFO[Skin.String(ButtonTextColor)]">common/settings1.png</textureradioonnofocus>
                 <textureradioofffocus colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">common/settings1.png</textureradioofffocus>
                 <textureradiooffnofocus colordiffuse="$INFO[Skin.String(ButtonTextColor)]">common/settings1.png</textureradiooffnofocus>
                 <radiowidth>125</radiowidth>
                 <radioheight>40</radioheight>
-                <radioposx>1015</radioposx>
+                <radioposx>1005</radioposx>
                 <radioposy>5</radioposy>
                 <label>$PARAM[label]</label>
                 <onclick>RunScript(script.skinshortcuts,type=manage&amp;menu=$PARAM[menu])</onclick>
@@ -360,41 +360,83 @@
                 <onright>$PARAM[resetid]</onright>
                 <selected>Control.HasFocus($PARAM[id])</selected>
             </control>
-            <control type="radiobutton" id="$PARAM[resetid]">
+            <!-- idle icon background -->
+            <control type="image">
+                <posx>1140</posx>
+                <posy>0</posy>
+                <width>60</width>
+                <height>50</height>
+                <texture border="10" colordiffuse="$INFO[Skin.String(ButtonColor)]">diffuse/panel.png</texture>
+                <visible>!Control.HasFocus($PARAM[resetid])</visible>
+                <animation effect="fade" start="0" end="100" time="150" type="Visible">Visible</animation>
+                <animation effect="fade" start="100" end="0" time="120" type="Hidden">Hidden</animation>
+            </control>
+            <!-- expanding focus panel -->
+            <control type="image">
                 <posx>915</posx>
                 <posy>0</posy>
                 <width>285</width>
                 <height>50</height>
+                <texture border="10" colordiffuse="$INFO[Skin.String(ButtonFocusColor)]">diffuse/panel.png</texture>
+                <visible>Control.HasFocus($PARAM[resetid])</visible>
+                <animation type="Visible" condition="!Window.IsActive(Custom_1105_SkinSettings.xml)">
+                    <effect type="zoom" start="21,100" end="100,100" center="1790,0" time="180" tween="cubic" easing="out" />
+                </animation>
+                <animation type="Visible" condition="Window.IsActive(Custom_1105_SkinSettings.xml)">
+                    <effect type="zoom" start="21,100" end="100,100" center="1877,0" time="180" tween="cubic" easing="out" />
+                </animation>
+                <animation type="Hidden" condition="!Window.IsActive(Custom_1105_SkinSettings.xml)">
+                    <effect type="zoom" start="100,100" end="21,100" center="1790,0" time="160" tween="cubic" easing="out" />
+                </animation>
+                <animation type="Hidden" condition="Window.IsActive(Custom_1105_SkinSettings.xml)">
+                    <effect type="zoom" start="100,100" end="21,100" center="1877,0" time="160" tween="cubic" easing="out" />
+                </animation>
+            </control>
+            <!-- label -->
+            <control type="label">
+                <posx>935</posx>
+                <posy>0</posy>
+                <width>205</width>
+                <height>50</height>
                 <align>left</align>
                 <aligny>center</aligny>
                 <font>Reg28</font>
-                <textoffsetx>20</textoffsetx>
-                <textwidth>205</textwidth>
-                <textcolor>00FFFFFF</textcolor>
-                <focusedcolor>$INFO[Skin.String(ButtonFocusTextColor)]</focusedcolor>
-                <texturenofocus colordiffuse="00FFFFFF">diffuse/panel_trans.png</texturenofocus>
-                <textureradioonfocus colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">special://skin/extras/media/reset.png</textureradioonfocus>
-                <textureradioonnofocus colordiffuse="$INFO[Skin.String(ButtonTextColor)]">special://skin/extras/media/reset.png</textureradioonnofocus>
-                <textureradioofffocus colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">special://skin/extras/media/reset.png</textureradioofffocus>
-                <textureradiooffnofocus colordiffuse="$INFO[Skin.String(ButtonTextColor)]">special://skin/extras/media/reset.png</textureradiooffnofocus>
-                <radiowidth>30</radiowidth>
-                <radioheight>30</radioheight>
-                <radioposx>239</radioposx>
-                <radioposy>10</radioposy>
+                <textcolor>$INFO[Skin.String(ButtonFocusTextColor)]</textcolor>
                 <label>$LOCALIZE[31634]</label>
+                <visible>Control.HasFocus($PARAM[resetid])</visible>
+                <animation effect="fade" start="0" end="100" time="140" delay="60" type="Visible">Visible</animation>
+                <animation effect="fade" start="100" end="0" time="80" type="Hidden">Hidden</animation>
+            </control>
+            <!-- icon (idle colour) -->
+            <control type="image">
+                <posx>1155</posx>
+                <posy>10</posy>
+                <width>30</width>
+                <height>30</height>
+                <texture colordiffuse="$INFO[Skin.String(ButtonTextColor)]">special://skin/extras/media/reset.png</texture>
+                <visible>!Control.HasFocus($PARAM[resetid])</visible>
+            </control>
+            <!-- icon (focus colour) -->
+            <control type="image">
+                <posx>1155</posx>
+                <posy>10</posy>
+                <width>30</width>
+                <height>30</height>
+                <texture colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">special://skin/extras/media/reset.png</texture>
+                <visible>Control.HasFocus($PARAM[resetid])</visible>
+            </control>
+            <!-- real button: invisible, handles focus and click -->
+            <control type="button" id="$PARAM[resetid]">
+                <posx>915</posx>
+                <posy>0</posy>
+                <width>285</width>
+                <height>50</height>
+                <texturefocus colordiffuse="00FFFFFF">diffuse/panel_trans.png</texturefocus>
+                <texturenofocus colordiffuse="00FFFFFF">diffuse/panel_trans.png</texturenofocus>
                 <onclick>RunScript(script.skinshortcuts,type=reset&amp;menu=$PARAM[menu]&amp;submenus=true)</onclick>
                 <onup>$PARAM[upresetid]</onup>
                 <ondown>$PARAM[downresetid]</ondown>
                 <onleft>$PARAM[id]</onleft>
-                <animation type="Focus" condition="!Window.IsActive(Custom_1105_SkinSettings.xml)">
-                    <effect type="zoom" start="25,100" end="100,100" center="1790,0" time="180" tween="cubic" easing="out" />
-                    <effect type="fade" start="0" end="100" time="120" />
-                </animation>
-                <animation type="Focus" condition="Window.IsActive(Custom_1105_SkinSettings.xml)">
-                    <effect type="zoom" start="25,100" end="100,100" center="1877,0" time="180" tween="cubic" easing="out" />
-                    <effect type="fade" start="0" end="100" time="120" />
-                </animation>
-                <selected>Control.HasFocus($PARAM[resetid])</selected>
             </control>
         </control>
     </include>
@@ -407,20 +449,20 @@
             <control type="radiobutton" id="$PARAM[id]">
                 <posx>0</posx>
                 <posy>0</posy>
-                <width>1140</width>
+                <width>1130</width>
                 <height>50</height>
                 <align>left</align>
                 <aligny>center</aligny>
                 <font>Reg28</font>
                 <textoffsetx>38</textoffsetx>
-                <textwidth>975</textwidth>
+                <textwidth>965</textwidth>
                 <textureradioonfocus colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">common/settings1.png</textureradioonfocus>
                 <textureradioonnofocus colordiffuse="$INFO[Skin.String(ButtonTextColor)]">common/settings1.png</textureradioonnofocus>
                 <textureradioofffocus colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">common/settings1.png</textureradioofffocus>
                 <textureradiooffnofocus colordiffuse="$INFO[Skin.String(ButtonTextColor)]">common/settings1.png</textureradiooffnofocus>
                 <radiowidth>125</radiowidth>
                 <radioheight>40</radioheight>
-                <radioposx>1015</radioposx>
+                <radioposx>1005</radioposx>
                 <radioposy>5</radioposy>
                 <label>$PARAM[label]</label>
                 <onclick>ActivateWindow(1106)</onclick>
@@ -429,28 +471,79 @@
                 <onright>$PARAM[resetid]</onright>
                 <selected>Control.HasFocus($PARAM[id])</selected>
             </control>
-            <control type="radiobutton" id="$PARAM[resetid]">
+            <!-- idle icon background -->
+            <control type="image">
+                <posx>1140</posx>
+                <posy>0</posy>
+                <width>60</width>
+                <height>50</height>
+                <texture border="10" colordiffuse="$INFO[Skin.String(ButtonColor)]">diffuse/panel.png</texture>
+                <visible>!Control.HasFocus($PARAM[resetid])</visible>
+                <animation effect="fade" start="0" end="100" time="150" type="Visible">Visible</animation>
+                <animation effect="fade" start="100" end="0" time="120" type="Hidden">Hidden</animation>
+            </control>
+            <!-- expanding focus panel -->
+            <control type="image">
                 <posx>915</posx>
                 <posy>0</posy>
                 <width>285</width>
                 <height>50</height>
+                <texture border="10" colordiffuse="$INFO[Skin.String(ButtonFocusColor)]">diffuse/panel.png</texture>
+                <visible>Control.HasFocus($PARAM[resetid])</visible>
+                <animation type="Visible" condition="!Window.IsActive(Custom_1105_SkinSettings.xml)">
+                    <effect type="zoom" start="21,100" end="100,100" center="1790,0" time="180" tween="cubic" easing="out" />
+                </animation>
+                <animation type="Visible" condition="Window.IsActive(Custom_1105_SkinSettings.xml)">
+                    <effect type="zoom" start="21,100" end="100,100" center="1877,0" time="180" tween="cubic" easing="out" />
+                </animation>
+                <animation type="Hidden" condition="!Window.IsActive(Custom_1105_SkinSettings.xml)">
+                    <effect type="zoom" start="100,100" end="21,100" center="1790,0" time="160" tween="cubic" easing="out" />
+                </animation>
+                <animation type="Hidden" condition="Window.IsActive(Custom_1105_SkinSettings.xml)">
+                    <effect type="zoom" start="100,100" end="21,100" center="1877,0" time="160" tween="cubic" easing="out" />
+                </animation>
+            </control>
+            <!-- label -->
+            <control type="label">
+                <posx>935</posx>
+                <posy>0</posy>
+                <width>205</width>
+                <height>50</height>
                 <align>left</align>
                 <aligny>center</aligny>
                 <font>Reg28</font>
-                <textoffsetx>20</textoffsetx>
-                <textwidth>205</textwidth>
-                <textcolor>00FFFFFF</textcolor>
-                <focusedcolor>$INFO[Skin.String(ButtonFocusTextColor)]</focusedcolor>
-                <texturenofocus colordiffuse="00FFFFFF">diffuse/panel_trans.png</texturenofocus>
-                <textureradioonfocus colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">special://skin/extras/media/reset.png</textureradioonfocus>
-                <textureradioonnofocus colordiffuse="$INFO[Skin.String(ButtonTextColor)]">special://skin/extras/media/reset.png</textureradioonnofocus>
-                <textureradioofffocus colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">special://skin/extras/media/reset.png</textureradioofffocus>
-                <textureradiooffnofocus colordiffuse="$INFO[Skin.String(ButtonTextColor)]">special://skin/extras/media/reset.png</textureradiooffnofocus>
-                <radiowidth>30</radiowidth>
-                <radioheight>30</radioheight>
-                <radioposx>239</radioposx>
-                <radioposy>10</radioposy>
+                <textcolor>$INFO[Skin.String(ButtonFocusTextColor)]</textcolor>
                 <label>$LOCALIZE[31634]</label>
+                <visible>Control.HasFocus($PARAM[resetid])</visible>
+                <animation effect="fade" start="0" end="100" time="140" delay="60" type="Visible">Visible</animation>
+                <animation effect="fade" start="100" end="0" time="80" type="Hidden">Hidden</animation>
+            </control>
+            <!-- icon (idle colour) -->
+            <control type="image">
+                <posx>1155</posx>
+                <posy>10</posy>
+                <width>30</width>
+                <height>30</height>
+                <texture colordiffuse="$INFO[Skin.String(ButtonTextColor)]">special://skin/extras/media/reset.png</texture>
+                <visible>!Control.HasFocus($PARAM[resetid])</visible>
+            </control>
+            <!-- icon (focus colour) -->
+            <control type="image">
+                <posx>1155</posx>
+                <posy>10</posy>
+                <width>30</width>
+                <height>30</height>
+                <texture colordiffuse="$INFO[Skin.String(ButtonFocusTextColor)]">special://skin/extras/media/reset.png</texture>
+                <visible>Control.HasFocus($PARAM[resetid])</visible>
+            </control>
+            <!-- real button: invisible, handles focus and click -->
+            <control type="button" id="$PARAM[resetid]">
+                <posx>915</posx>
+                <posy>0</posy>
+                <width>285</width>
+                <height>50</height>
+                <texturefocus colordiffuse="00FFFFFF">diffuse/panel_trans.png</texturefocus>
+                <texturenofocus colordiffuse="00FFFFFF">diffuse/panel_trans.png</texturenofocus>
                 <onclick>RunScript(script.bingie.toolbox,action=dialogyesno,header=$LOCALIZE[31415]?,message=$LOCALIZE[31354],yesaction=
 							  Skin.Reset(ActionAdvantureMovies.path)|
 							  Skin.Reset(DramaMovies.path)|
@@ -831,15 +924,6 @@
                 <onup>$PARAM[upresetid]</onup>
                 <ondown>$PARAM[downresetid]</ondown>
                 <onleft>$PARAM[id]</onleft>
-                <animation type="Focus" condition="!Window.IsActive(Custom_1105_SkinSettings.xml)">
-                    <effect type="zoom" start="25,100" end="100,100" center="1790,0" time="180" tween="cubic" easing="out" />
-                    <effect type="fade" start="0" end="100" time="120" />
-                </animation>
-                <animation type="Focus" condition="Window.IsActive(Custom_1105_SkinSettings.xml)">
-                    <effect type="zoom" start="25,100" end="100,100" center="1877,0" time="180" tween="cubic" easing="out" />
-                    <effect type="fade" start="0" end="100" time="120" />
-                </animation>
-                <selected>Control.HasFocus($PARAM[resetid])</selected>
             </control>
         </control>
     </include>
