@@ -819,30 +819,28 @@
 				<colordiffuse>$VAR[BingieLogoColorVar]</colordiffuse>
 			</control>
 
-			<control type="group">
+			<control type="grouplist">
 				<visible>!Skin.HasSetting(DisableBingieLogo) + [Window.IsActive(1110) | Window.IsActive(1111) | Window.IsActive(1120) | Window.IsActive(1114)]</visible>
+				<orientation>horizontal</orientation>
 				<height>56</height>
 				<width>300</width>
+				<itemgap>10</itemgap>
 				<right>124</right>
 				<top>977</top>
-				<!-- line is pinned to the left of the block so it is at the same x in every hub; the name is right aligned -->
-				<control type="image">
-					<posx>0</posx>
-					<posy>0</posy>
-					<width>9</width>
-					<height>40</height>
-					<texture background="true" colordiffuse="$VAR[BingieLogoColorVar]">bingie/line.png</texture>
-				</control>
-				<control type="label">
-					<posx>19</posx>
-					<posy>0</posy>
-					<width>281</width>
-					<height>39</height>
-					<aligny>center</aligny>
-					<font>bold38</font>
-					<align>right</align>
-					<label>$VAR[HubNames]</label>
-				</control>
+				<align>left</align>
+			<control type="image">
+				<width>9</width>
+				<height>40</height>
+				<texture background="true" colordiffuse="$VAR[BingieLogoColorVar]">bingie/line.png</texture>
+			</control>
+			<control type="label">
+				<width>auto</width>
+				<aligny>center</aligny>
+				<height>39</height>
+                <font>bold38</font>
+				<align>left</align>
+				<label>$VAR[HubNames]</label>
+			</control>
 			</control>								       
 
 		<include>Header</include>
