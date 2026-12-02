@@ -371,25 +371,19 @@
                 <animation effect="fade" start="0" end="100" time="150" type="Visible">Visible</animation>
                 <animation effect="fade" start="100" end="0" time="120" type="Hidden">Hidden</animation>
             </control>
-            <!-- expanding focus panel -->
+            <!-- expanding focus panel: 570px control whose centre is the panel's right edge, so zooming X grows/shrinks it from the right -->
             <control type="image">
                 <posx>915</posx>
                 <posy>0</posy>
-                <width>285</width>
+                <width>570</width>
                 <height>50</height>
-                <texture border="10" colordiffuse="$INFO[Skin.String(ButtonFocusColor)]">diffuse/panel.png</texture>
+                <texture colordiffuse="$INFO[Skin.String(ButtonFocusColor)]">special://skin/extras/media/resetpanel.png</texture>
                 <visible>Control.HasFocus($PARAM[resetid])</visible>
-                <animation type="Visible" condition="!Window.IsActive(Custom_1105_SkinSettings.xml)">
-                    <effect type="zoom" start="21,100" end="100,100" center="1790,0" time="180" tween="cubic" easing="out" />
+                <animation type="Visible">
+                    <effect type="zoom" start="21,100" end="100,100" time="200" tween="cubic" easing="out" />
                 </animation>
-                <animation type="Visible" condition="Window.IsActive(Custom_1105_SkinSettings.xml)">
-                    <effect type="zoom" start="21,100" end="100,100" center="1877,0" time="180" tween="cubic" easing="out" />
-                </animation>
-                <animation type="Hidden" condition="!Window.IsActive(Custom_1105_SkinSettings.xml)">
-                    <effect type="zoom" start="100,100" end="21,100" center="1790,0" time="160" tween="cubic" easing="out" />
-                </animation>
-                <animation type="Hidden" condition="Window.IsActive(Custom_1105_SkinSettings.xml)">
-                    <effect type="zoom" start="100,100" end="21,100" center="1877,0" time="160" tween="cubic" easing="out" />
+                <animation type="Hidden">
+                    <effect type="zoom" start="100,100" end="21,100" time="180" tween="cubic" easing="out" />
                 </animation>
             </control>
             <!-- label -->
@@ -482,25 +476,19 @@
                 <animation effect="fade" start="0" end="100" time="150" type="Visible">Visible</animation>
                 <animation effect="fade" start="100" end="0" time="120" type="Hidden">Hidden</animation>
             </control>
-            <!-- expanding focus panel -->
+            <!-- expanding focus panel: 570px control whose centre is the panel's right edge, so zooming X grows/shrinks it from the right -->
             <control type="image">
                 <posx>915</posx>
                 <posy>0</posy>
-                <width>285</width>
+                <width>570</width>
                 <height>50</height>
-                <texture border="10" colordiffuse="$INFO[Skin.String(ButtonFocusColor)]">diffuse/panel.png</texture>
+                <texture colordiffuse="$INFO[Skin.String(ButtonFocusColor)]">special://skin/extras/media/resetpanel.png</texture>
                 <visible>Control.HasFocus($PARAM[resetid])</visible>
-                <animation type="Visible" condition="!Window.IsActive(Custom_1105_SkinSettings.xml)">
-                    <effect type="zoom" start="21,100" end="100,100" center="1790,0" time="180" tween="cubic" easing="out" />
+                <animation type="Visible">
+                    <effect type="zoom" start="21,100" end="100,100" time="200" tween="cubic" easing="out" />
                 </animation>
-                <animation type="Visible" condition="Window.IsActive(Custom_1105_SkinSettings.xml)">
-                    <effect type="zoom" start="21,100" end="100,100" center="1877,0" time="180" tween="cubic" easing="out" />
-                </animation>
-                <animation type="Hidden" condition="!Window.IsActive(Custom_1105_SkinSettings.xml)">
-                    <effect type="zoom" start="100,100" end="21,100" center="1790,0" time="160" tween="cubic" easing="out" />
-                </animation>
-                <animation type="Hidden" condition="Window.IsActive(Custom_1105_SkinSettings.xml)">
-                    <effect type="zoom" start="100,100" end="21,100" center="1877,0" time="160" tween="cubic" easing="out" />
+                <animation type="Hidden">
+                    <effect type="zoom" start="100,100" end="21,100" time="180" tween="cubic" easing="out" />
                 </animation>
             </control>
             <!-- label -->
