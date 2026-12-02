@@ -644,6 +644,8 @@
         <value condition="!String.IsEmpty(Skin.String(spotlighthome.path)) + String.IsEqual(Window.Property(menuname),home.widgets)">$INFO[Skin.String(spotlighthome.path)]</value>
 		<value condition="!String.IsEmpty(Skin.String(spotlightmyhub.path)) + String.IsEqual(Window.Property(menuname),customhub)">$INFO[Skin.String(spotlightmyhub.path)]</value>
 		<value condition="!String.IsEmpty(Skin.String(spotlightadulthub.path)) + String.IsEqual(Window.Property(menuname),adulthub)">$INFO[Skin.String(spotlightadulthub.path)]</value>
+		<value condition="!String.IsEmpty(Skin.String(spotlightmyhub2.path)) + String.IsEqual(Window.Property(menuname),customhub2)">$INFO[Skin.String(spotlightmyhub2.path)]</value>
+		<value condition="!String.IsEmpty(Skin.String(spotlightprograms.path)) + String.IsEqual(Window.Property(menuname),programshub)">$INFO[Skin.String(spotlightprograms.path)]</value>
 		<value condition="!String.IsEmpty(Skin.String(spotlightmovies.path)) + String.IsEqual(Window.Property(menuname),moviehub)">$INFO[Skin.String(spotlightmovies.path)]</value>
 		<value condition="!String.IsEmpty(Skin.String(spotlighttvshows.path)) + String.IsEqual(Window.Property(menuname),tvshowhub)">$INFO[Skin.String(spotlighttvshows.path)]</value>
 		<value condition="!String.IsEmpty(Skin.String(spotlightnew.path)) + String.IsEqual(Window.Property(menuname),newhub)">$INFO[Skin.String(spotlightnew.path)]</value>
@@ -651,6 +653,8 @@
 		<value condition="String.IsEmpty(Skin.String(spotlighthome.path)) + String.IsEqual(Window.Property(menuname),home.widgets)">$LOCALIZE[571]</value>
 		<value condition="String.IsEmpty(Skin.String(spotlightmyhub.path)) + String.IsEqual(Window.Property(menuname),customhub)">$LOCALIZE[571]</value>
 		<value condition="String.IsEmpty(Skin.String(spotlightadulthub.path)) + String.IsEqual(Window.Property(menuname),adulthub)">$LOCALIZE[571]</value>
+		<value condition="String.IsEmpty(Skin.String(spotlightmyhub2.path)) + String.IsEqual(Window.Property(menuname),customhub2)">$LOCALIZE[571]</value>
+		<value condition="String.IsEmpty(Skin.String(spotlightprograms.path)) + String.IsEqual(Window.Property(menuname),programshub)">$LOCALIZE[571]</value>
 		<value condition="String.IsEmpty(Skin.String(spotlightmovies.path)) + String.IsEqual(Window.Property(menuname),moviehub)">$LOCALIZE[571]</value>
 		<value condition="String.IsEmpty(Skin.String(spotlighttvshows.path)) + String.IsEqual(Window.Property(menuname),tvshowhub)">$LOCALIZE[571]</value>
 		<value condition="String.IsEmpty(Skin.String(spotlightnew.path)) + String.IsEqual(Window.Property(menuname),newhub)">$LOCALIZE[571]</value>

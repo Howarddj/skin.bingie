@@ -773,6 +773,8 @@
                 <include condition="Window.IsActive(1112)">skinshortcuts-template-newhub</include>
                 <include condition="Window.IsActive(1113)">skinshortcuts-template-customhub</include>
                 <include condition="Window.IsActive(1123)">skinshortcuts-template-adulthub</include>
+                <include condition="Window.IsActive(1124)">skinshortcuts-template-customhub2</include>
+                <include condition="Window.IsActive(1125)">skinshortcuts-template-programshub</include>
                 <include condition="Window.IsActive(1114)">skinshortcuts-template-mylisthub</include>
 				<include condition="Window.IsActive(1120)">skinshortcuts-template-animehub</include>				
             </control>
@@ -791,7 +793,7 @@
 	
 			<!--Bingie Logo Diffuse-->
 			<control type="image">
-				<visible>!Skin.HasSetting(DisableBingieLogo) + [Window.IsActive(Home) | Window.IsActive(1110) | Window.IsActive(1111) | Window.IsActive(1112) | Window.IsActive(1113) | Window.IsActive(1123) | Window.IsActive(1120) | Window.IsActive(1114)]</visible> 
+				<visible>!Skin.HasSetting(DisableBingieLogo) + [Window.IsActive(Home) | Window.IsActive(1110) | Window.IsActive(1111) | Window.IsActive(1112) | Window.IsActive(1113) | Window.IsActive(1123) | Window.IsActive(1124) | Window.IsActive(1125) | Window.IsActive(1120) | Window.IsActive(1114)]</visible> 
 				<description>diffuse behind Bingie logo</description>
 				<animation effect="slide" end="-66" time="0" condition="Window.IsActive(1110) | Window.IsActive(1111) | Window.IsActive(1114)">Conditional</animation>
 				<right>470</right>

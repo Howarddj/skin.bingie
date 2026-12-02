@@ -2400,7 +2400,13 @@
         <value condition="Window.IsActive(1113)"/>
         <!-- adult hub -->
         <value condition="Window.IsActive(1123) + !String.IsEmpty(Skin.String(spotlightadulthub.path))">$INFO[Skin.String(spotlightadulthub.path)]</value>
-        <value condition="Window.IsActive(1123)"/>		
+        <value condition="Window.IsActive(1123)"/>
+        <!-- custom hub 2 -->
+        <value condition="Window.IsActive(1124) + !String.IsEmpty(Skin.String(spotlightmyhub2.path))">$INFO[Skin.String(spotlightmyhub2.path)]</value>
+        <value condition="Window.IsActive(1124)"/>
+        <!-- programs hub -->
+        <value condition="Window.IsActive(1125) + !String.IsEmpty(Skin.String(spotlightprograms.path))">$INFO[Skin.String(spotlightprograms.path)]</value>
+        <value condition="Window.IsActive(1125)"/>		
 		<!-- anime hub -->
         <value condition="Window.IsActive(1120) + !String.IsEmpty(Skin.String(spotlightanime.path))">$INFO[Skin.String(spotlightanime.path)]</value>
         <value condition="Window.IsActive(1120)">$VAR[DefSpotlightAnimeHubContent]</value>

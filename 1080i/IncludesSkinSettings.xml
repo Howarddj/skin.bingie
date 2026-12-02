@@ -1961,7 +1961,19 @@
             <param name="label" value="31613" />
             <param name="action" value="RunScript(script.skinshortcuts,type=manage&amp;menu=adulthub)" />
             <param name="visible" value="true" />
-        </include>		
+        </include>
+		<include content="SkinSettings_ActionButton">
+            <param name="id" value="31629" />
+            <param name="label" value="31629" />
+            <param name="action" value="RunScript(script.skinshortcuts,type=manage&amp;menu=customhub2)" />
+            <param name="visible" value="true" />
+        </include>
+		<include content="SkinSettings_ActionButton">
+            <param name="id" value="31631" />
+            <param name="label" value="31631" />
+            <param name="action" value="RunScript(script.skinshortcuts,type=manage&amp;menu=programshub)" />
+            <param name="visible" value="true" />
+        </include>
         <control type="label" id="31170">
             <include>SkinSettings_Header</include>
             <label>$LOCALIZE[31170]</label>

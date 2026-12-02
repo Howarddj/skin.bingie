@@ -45,6 +45,11 @@
         <icon>shortcuts/widget.png</icon>
         <visible>Skin.HasSetting(ShowAdultHub)</visible>
     </item>
+    <item name="programs">
+        <label>$LOCALIZE[31630]</label>
+        <action>ActivateWindow(1125,return)</action>
+        <icon>special://skin/extras/icons/addonprogram.png</icon>
+    </item>
     <item name="categories">
         <label>$LOCALIZE[31025]</label>
         <action>ActivateWindow(1119,return)</action>
@@ -194,6 +199,16 @@
   <menu name="customhub" type="widgets"/>
 
   <menu name="adulthub" type="widgets"/>
+
+  <menu name="customhub2" type="widgets"/>
+
+  <menu name="programshub" type="widgets">
+    <item name="programaddons">
+        <label>$LOCALIZE[31632]</label>
+        <property name="widgetPath">addons://sources/executable/</property>
+        <property name="widgetTarget">programs</property>
+    </item>
+  </menu>
 
   <menu name="somethinghub" type="widgets">
     <item name="defsomethinghubname">
@@ -397,6 +412,12 @@
       </shortcut>
       <shortcut name="31252-activatewindow-1113-return" label="$LOCALIZE[31252]" icon="shortcuts/widget.png">
         <action>ActivateWindow(1113,return)</action>
+      </shortcut>
+      <shortcut name="31628-activatewindow-1124-return" label="$LOCALIZE[31628]" icon="shortcuts/widget.png">
+        <action>ActivateWindow(1124,return)</action>
+      </shortcut>
+      <shortcut name="31630-activatewindow-1125-return" label="$LOCALIZE[31630]" icon="special://skin/extras/icons/addonprogram.png">
+        <action>ActivateWindow(1125,return)</action>
       </shortcut>
       <shortcut name="adult-activatewindow-1123-return" label="$LOCALIZE[31612]" icon="shortcuts/widget.png">
         <action>ActivateWindow(1123,return)</action>

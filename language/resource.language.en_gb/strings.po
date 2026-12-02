@@ -2557,3 +2557,23 @@ msgstr ""
 msgctxt "#31627"
 msgid "Not logged in"
 msgstr ""
+
+msgctxt "#31628"
+msgid "Custom Hub 2"
+msgstr ""
+
+msgctxt "#31629"
+msgid "Customize custom hub 2"
+msgstr ""
+
+msgctxt "#31630"
+msgid "Programs"
+msgstr ""
+
+msgctxt "#31631"
+msgid "Customize programs hub"
+msgstr ""
+
+msgctxt "#31632"
+msgid "Program add-ons"
+msgstr ""

@@ -199,7 +199,7 @@
                         <font>Reg24</font>
 						<scrollspeed>160</scrollspeed>
 						<textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
-						<visible>String.IsEqual(Window.Property(menuname),home.widgets) | String.IsEqual(Window.Property(menuname),customhub) | String.IsEqual(Window.Property(menuname),adulthub) | String.IsEqual(Window.Property(menuname),moviehub) | String.IsEqual(Window.Property(menuname),tvshowhub) | String.IsEqual(Window.Property(menuname),newhub) | String.IsEqual(Window.Property(menuname),animehub)</visible>
+						<visible>String.IsEqual(Window.Property(menuname),home.widgets) | String.IsEqual(Window.Property(menuname),customhub) | String.IsEqual(Window.Property(menuname),adulthub) | String.IsEqual(Window.Property(menuname),customhub2) | String.IsEqual(Window.Property(menuname),programshub) | String.IsEqual(Window.Property(menuname),moviehub) | String.IsEqual(Window.Property(menuname),tvshowhub) | String.IsEqual(Window.Property(menuname),newhub) | String.IsEqual(Window.Property(menuname),animehub)</visible>
 					</control>
 					<control type="fadelabel">
 						<left>5</left>
@@ -213,7 +213,7 @@
 						<pauseatend>2500</pauseatend>
 						<orientation>horizontal</orientation>
                         <textcolor>$INFO[Skin.String(GeneralTextColor)]</textcolor>
-						<visible>String.IsEqual(Window.Property(menuname),home.widgets) | String.IsEqual(Window.Property(menuname),customhub) | String.IsEqual(Window.Property(menuname),adulthub) | String.IsEqual(Window.Property(menuname),moviehub) | String.IsEqual(Window.Property(menuname),tvshowhub) | String.IsEqual(Window.Property(menuname),newhub) | String.IsEqual(Window.Property(menuname),animehub)</visible>
+						<visible>String.IsEqual(Window.Property(menuname),home.widgets) | String.IsEqual(Window.Property(menuname),customhub) | String.IsEqual(Window.Property(menuname),adulthub) | String.IsEqual(Window.Property(menuname),customhub2) | String.IsEqual(Window.Property(menuname),programshub) | String.IsEqual(Window.Property(menuname),moviehub) | String.IsEqual(Window.Property(menuname),tvshowhub) | String.IsEqual(Window.Property(menuname),newhub) | String.IsEqual(Window.Property(menuname),animehub)</visible>
 					</control>
 					<!--Widget style label-->
 					<control type="label">
@@ -432,6 +432,28 @@
 					<visible>String.IsEqual(Window.Property(menuname),adulthub)</visible>
 					<visible>!Skin.HasSetting(DisableSpotlightContent)</visible>
 				</control>
+
+				<!--Spotlight Custom Hub 2-->
+				<control type="button" id="39002">
+					<width>510</width>
+					<height>58</height>
+					<align>center</align>
+					<label>$LOCALIZE[31379]</label>
+					<onclick>RunScript(script.skinshortcuts,type=skinstring&amp;skinPath=spotlightmyhub2.path)</onclick>
+					<visible>String.IsEqual(Window.Property(menuname),customhub2)</visible>
+					<visible>!Skin.HasSetting(DisableSpotlightContent)</visible>
+				</control>
+
+				<!--Spotlight Programs Hub-->
+				<control type="button" id="39003">
+					<width>510</width>
+					<height>58</height>
+					<align>center</align>
+					<label>$LOCALIZE[31379]</label>
+					<onclick>RunScript(script.skinshortcuts,type=skinstring&amp;skinPath=spotlightprograms.path)</onclick>
+					<visible>String.IsEqual(Window.Property(menuname),programshub)</visible>
+					<visible>!Skin.HasSetting(DisableSpotlightContent)</visible>
+				</control>
 				
 				<!--Spotlight Movie Hub-->
 				<control type="button" id="31373">
@@ -518,7 +540,7 @@
 					<width>510</width>
 					<height>58</height>
 					<align>center</align>
-					<visible>![String.EndsWith(Window.Property(menuname),.widgets) | String.IsEqual(Window.Property(menuname),moviehub) | String.IsEqual(Window.Property(menuname),tvshowhub) | String.IsEqual(Window.Property(menuname),newhub) | String.IsEqual(Window.Property(menuname),animehub) | String.IsEqual(Window.Property(menuname),mylisthub) | String.IsEqual(Window.Property(menuname),customhub) | String.IsEqual(Window.Property(menuname),adulthub) | String.IsEqual(Window.Property(menuname),somethinghub)]</visible>
+					<visible>![String.EndsWith(Window.Property(menuname),.widgets) | String.IsEqual(Window.Property(menuname),moviehub) | String.IsEqual(Window.Property(menuname),tvshowhub) | String.IsEqual(Window.Property(menuname),newhub) | String.IsEqual(Window.Property(menuname),animehub) | String.IsEqual(Window.Property(menuname),mylisthub) | String.IsEqual(Window.Property(menuname),customhub) | String.IsEqual(Window.Property(menuname),adulthub) | String.IsEqual(Window.Property(menuname),customhub2) | String.IsEqual(Window.Property(menuname),programshub) | String.IsEqual(Window.Property(menuname),somethinghub)]</visible>
 					<label>$VAR[ChangeShortcutWidget]</label>
 				</control>
 				
@@ -545,7 +567,7 @@
 					<height>58</height>
 					<align>center</align>
 					<label>$LOCALIZE[31490]</label>
-					<visible>[String.EndsWith(Window.Property(menuname),.widgets) | String.IsEqual(Window.Property(menuname),moviehub) | String.IsEqual(Window.Property(menuname),tvshowhub) | String.IsEqual(Window.Property(menuname),newhub) | String.IsEqual(Window.Property(menuname),animehub) | String.IsEqual(Window.Property(menuname),mylisthub) | String.IsEqual(Window.Property(menuname),customhub) | String.IsEqual(Window.Property(menuname),adulthub) | String.IsEqual(Window.Property(menuname),somethinghub)]</visible>
+					<visible>[String.EndsWith(Window.Property(menuname),.widgets) | String.IsEqual(Window.Property(menuname),moviehub) | String.IsEqual(Window.Property(menuname),tvshowhub) | String.IsEqual(Window.Property(menuname),newhub) | String.IsEqual(Window.Property(menuname),animehub) | String.IsEqual(Window.Property(menuname),mylisthub) | String.IsEqual(Window.Property(menuname),customhub) | String.IsEqual(Window.Property(menuname),adulthub) | String.IsEqual(Window.Property(menuname),customhub2) | String.IsEqual(Window.Property(menuname),programshub) | String.IsEqual(Window.Property(menuname),somethinghub)]</visible>
 				</control>
                 <control type="button" id="310"> 
 					<label/>
