@@ -827,7 +827,7 @@
 				<itemgap>10</itemgap>
 				<right>124</right>
 				<top>977</top>
-				<align>right</align>
+				<align>left</align>
 			<control type="image">
 				<width>9</width>
 				<height>40</height>
@@ -838,7 +838,7 @@
 				<aligny>center</aligny>
 				<height>39</height>
                 <font>bold38</font>
-				<align>right</align>
+				<align>left</align>
 				<label>$VAR[HubNames]</label>
 			</control>
 			</control>								       
