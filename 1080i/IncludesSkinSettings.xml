@@ -380,10 +380,10 @@
                 <texture colordiffuse="$INFO[Skin.String(ButtonFocusColor)]">special://skin/extras/media/resetpanel.png</texture>
                 <visible>Control.HasFocus($PARAM[resetid])</visible>
                 <animation type="Visible">
-                    <effect type="zoom" start="21,100" end="100,100" time="200" tween="cubic" easing="out" />
+                    <effect type="zoom" start="21,100" end="100,100" center="auto" time="200" tween="cubic" easing="out" />
                 </animation>
                 <animation type="Hidden">
-                    <effect type="zoom" start="100,100" end="21,100" time="180" tween="cubic" easing="out" />
+                    <effect type="zoom" start="100,100" end="21,100" center="auto" time="180" tween="cubic" easing="out" />
                 </animation>
             </control>
             <!-- label -->
@@ -485,10 +485,10 @@
                 <texture colordiffuse="$INFO[Skin.String(ButtonFocusColor)]">special://skin/extras/media/resetpanel.png</texture>
                 <visible>Control.HasFocus($PARAM[resetid])</visible>
                 <animation type="Visible">
-                    <effect type="zoom" start="21,100" end="100,100" time="200" tween="cubic" easing="out" />
+                    <effect type="zoom" start="21,100" end="100,100" center="auto" time="200" tween="cubic" easing="out" />
                 </animation>
                 <animation type="Hidden">
-                    <effect type="zoom" start="100,100" end="21,100" time="180" tween="cubic" easing="out" />
+                    <effect type="zoom" start="100,100" end="21,100" center="auto" time="180" tween="cubic" easing="out" />
                 </animation>
             </control>
             <!-- label -->
