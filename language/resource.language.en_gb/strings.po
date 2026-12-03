@@ -2589,3 +2589,67 @@ msgstr ""
 msgctxt "#31645"
 msgid "Bingie logo color"
 msgstr ""
+
+msgctxt "#31650"
+msgid "Import menu layout"
+msgstr ""
+
+msgctxt "#31651"
+msgid "Choose a menu layout or skin backup"
+msgstr ""
+
+msgctxt "#31652"
+msgid "Choose what to import"
+msgstr ""
+
+msgctxt "#31653"
+msgid "Nothing to import was found in that file."
+msgstr ""
+
+msgctxt "#31654"
+msgid "Skin settings"
+msgstr ""
+
+msgctxt "#31655"
+msgid "View selections"
+msgstr ""
+
+msgctxt "#31656"
+msgid "Import finished"
+msgstr ""
+
+msgctxt "#31657"
+msgid "Imported: %s"
+msgstr ""
+
+msgctxt "#31658"
+msgid "Skipped (not in this skin): %s"
+msgstr ""
+
+msgctxt "#31659"
+msgid "Could not read that file."
+msgstr ""
+
+msgctxt "#31660"
+msgid "Main menu"
+msgstr ""
+
+msgctxt "#31661"
+msgid "submenu"
+msgstr ""
+
+msgctxt "#31662"
+msgid "Power menu"
+msgstr ""
+
+msgctxt "#31663"
+msgid "Search menu"
+msgstr ""
+
+msgctxt "#31664"
+msgid "TMDb search menu"
+msgstr ""
+
+msgctxt "#31665"
+msgid "hub"
+msgstr ""

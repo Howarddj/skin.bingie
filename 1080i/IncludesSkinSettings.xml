@@ -2759,9 +2759,9 @@
         </include>
         <include content="SkinSettings_ActionButton">
             <param name="id" value="31273" />
-            <param name="label" value="31273" />
-            <param name="action" value="RunScript(script.skin.helper.skinbackup,action=RESTORE)" />
-            <param name="visible" value="System.HasAddon(script.skin.helper.skinbackup)" />
+            <param name="label" value="31650" />
+            <param name="action" value="RunScript(special://skin/scripts/bingie_import.py)" />
+            <param name="visible" value="true" />
         </include>
         <include content="SkinSettings_ActionButton">
             <param name="id" value="31274" />
