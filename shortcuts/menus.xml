@@ -42,7 +42,7 @@
     <item name="adult">
         <label>$LOCALIZE[31612]</label>
         <action>ActivateWindow(1123,return)</action>
-        <icon>shortcuts/widget.png</icon>
+        <icon>special://skin/extras/icons/adulthub.png</icon>
         <visible>Skin.HasSetting(ShowAdultHub)</visible>
     </item>
     <item name="programs">
@@ -420,7 +420,7 @@
       <shortcut name="31630-activatewindow-1125-return" label="$LOCALIZE[31630]" icon="special://skin/extras/icons/addonprogram.png">
         <action>ActivateWindow(1125,return)</action>
       </shortcut>
-      <shortcut name="adult-activatewindow-1123-return" label="$LOCALIZE[31612]" icon="shortcuts/widget.png">
+      <shortcut name="adult-activatewindow-1123-return" label="$LOCALIZE[31612]" icon="special://skin/extras/icons/adulthub.png">
         <action>ActivateWindow(1123,return)</action>
       </shortcut>
       <shortcut name="32022-activatewindow-1116-return" label="$LOCALIZE[31592]" icon="shortcuts/antenna.png" visible="PVR.HasTVChannels | PVR.HasRadioChannels">
